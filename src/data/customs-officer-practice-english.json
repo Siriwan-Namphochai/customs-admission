@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "ENG-001",
+    "category": "english",
+    "topic": "Subject-verb agreement",
+    "question": "Neither the inspector nor the two assistants ___ available for the afternoon shift.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "is"
+      },
+      {
+        "label": "B",
+        "text": "are"
+      },
+      {
+        "label": "C",
+        "text": "was"
+      },
+      {
+        "label": "D",
+        "text": "be"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "เมื่อเชื่อมประธานด้วย neither...nor กริยาสอดคล้องกับประธานที่อยู่ใกล้กริยาที่สุด ในข้อนี้คือ the two assistants ซึ่งเป็นพหูพจน์ จึงใช้ are.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-002",
+    "category": "english",
+    "topic": "Present perfect",
+    "question": "Ms. Niran ___ at the customs office since 2021.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "works"
+      },
+      {
+        "label": "B",
+        "text": "worked"
+      },
+      {
+        "label": "C",
+        "text": "has worked"
+      },
+      {
+        "label": "D",
+        "text": "is working"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ใช้ present perfect กับเหตุการณ์ที่เริ่มในอดีตและดำเนินต่อมาถึงปัจจุบัน คำว่า since ระบุเวลาเริ่มต้น จึงใช้ has worked.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-003",
+    "category": "english",
+    "topic": "Passive voice",
+    "question": "All application forms ___ before they are sent to the regional office.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "check"
+      },
+      {
+        "label": "B",
+        "text": "are checked"
+      },
+      {
+        "label": "C",
+        "text": "have checking"
+      },
+      {
+        "label": "D",
+        "text": "checked"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "แบบฟอร์มเป็นสิ่งที่ถูกตรวจ ไม่ใช่ผู้ตรวจ จึงใช้ passive voice: are ตามด้วย past participle checked.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-004",
+    "category": "english",
+    "topic": "Third conditional",
+    "question": "If the officer ___ the seal more carefully, she would have noticed the damage.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "examined"
+      },
+      {
+        "label": "B",
+        "text": "has examined"
+      },
+      {
+        "label": "C",
+        "text": "had examined"
+      },
+      {
+        "label": "D",
+        "text": "would examine"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "เป็นเงื่อนไขสมมติที่ตรงข้ามกับเหตุการณ์ในอดีต ใช้ If ตามด้วย past perfect had examined และผลลัพธ์ would have noticed.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-005",
+    "category": "english",
+    "topic": "Relative clauses",
+    "question": "The counter ___ applicants submit their documents closes at 4 p.m.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "which"
+      },
+      {
+        "label": "B",
+        "text": "whose"
+      },
+      {
+        "label": "C",
+        "text": "where"
+      },
+      {
+        "label": "D",
+        "text": "who"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ใช้ where เพื่ออ้างถึงสถานที่ซึ่งมีการยื่นเอกสารเกิดขึ้น คือ counter ที่ผู้สมัครยื่นเอกสาร.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-006",
+    "category": "english",
+    "topic": "Gerunds and infinitives",
+    "question": "The committee recommends ___ each supporting document before filing.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "verify"
+      },
+      {
+        "label": "B",
+        "text": "to verify"
+      },
+      {
+        "label": "C",
+        "text": "verifying"
+      },
+      {
+        "label": "D",
+        "text": "verified"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "เมื่อ recommend ตามด้วยการกระทำโดยไม่มีกรรมที่เป็นบุคคล ใช้ gerund จึงเป็น verifying.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-007",
+    "category": "english",
+    "topic": "Modal verbs",
+    "question": "Visitors ___ display their identification badges while inside the secure area.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "must"
+      },
+      {
+        "label": "B",
+        "text": "might have"
+      },
+      {
+        "label": "C",
+        "text": "would"
+      },
+      {
+        "label": "D",
+        "text": "used to"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "must ใช้แสดงข้อบังคับหรือความจำเป็น ผู้เข้าเยี่ยมชมจึงต้องติดบัตรประจำตัวในพื้นที่ควบคุม.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-008",
+    "category": "english",
+    "topic": "Reported speech",
+    "question": "The supervisor said that the courier ___ the papers the day before.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "delivers"
+      },
+      {
+        "label": "B",
+        "text": "has delivered"
+      },
+      {
+        "label": "C",
+        "text": "had delivered"
+      },
+      {
+        "label": "D",
+        "text": "will deliver"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "การส่งเอกสารเกิดก่อนเวลาที่ผู้บังคับบัญชาพูด จึงใช้ past perfect had delivered ใน reported speech.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-009",
+    "category": "english",
+    "topic": "Articles",
+    "question": "The office received ___ urgent request from the port authority.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "a"
+      },
+      {
+        "label": "B",
+        "text": "an"
+      },
+      {
+        "label": "C",
+        "text": "the"
+      },
+      {
+        "label": "D",
+        "text": "no article"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "urgent เริ่มด้วยเสียงสระ จึงใช้ an กับคำนามเอกพจน์ request ที่กล่าวถึงครั้งแรก.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-010",
+    "category": "english",
+    "topic": "Prepositions",
+    "question": "The unit is responsible ___ updating the inspection schedule.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "to"
+      },
+      {
+        "label": "B",
+        "text": "with"
+      },
+      {
+        "label": "C",
+        "text": "for"
+      },
+      {
+        "label": "D",
+        "text": "at"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "สำนวนที่ถูกต้องคือ be responsible for และเมื่อ for ตามด้วยการกระทำ ให้ใช้ gerund คือ updating.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-011",
+    "category": "english",
+    "topic": "Concessive clauses",
+    "question": "___ the heavy rain, the inspection team reached the warehouse on time.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Although"
+      },
+      {
+        "label": "B",
+        "text": "Despite"
+      },
+      {
+        "label": "C",
+        "text": "Because"
+      },
+      {
+        "label": "D",
+        "text": "Unless"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "despite ต้องตามด้วยคำนามหรือคำนามวลี เช่น the heavy rain ส่วน although ต้องตามด้วยประโยคที่มีกริยา.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-012",
+    "category": "english",
+    "topic": "Comparatives",
+    "question": "This route is ___ than the coastal road during the morning rush.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "more short"
+      },
+      {
+        "label": "B",
+        "text": "shortest"
+      },
+      {
+        "label": "C",
+        "text": "shorter"
+      },
+      {
+        "label": "D",
+        "text": "the shorter"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "คำคุณศัพท์พยางค์เดียว short ทำรูปเปรียบเทียบโดยเติม -er และใช้ than ตามหลัง จึงเป็น shorter than.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-013",
+    "category": "english",
+    "topic": "Conditionals",
+    "question": "You cannot enter the storage room ___ an authorized officer accompanies you.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "if"
+      },
+      {
+        "label": "B",
+        "text": "unless"
+      },
+      {
+        "label": "C",
+        "text": "because"
+      },
+      {
+        "label": "D",
+        "text": "while"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "unless มีความหมายเทียบเท่ากับ if not ในประโยคนี้จึงหมายถึงเข้าไม่ได้หากไม่มีเจ้าหน้าที่ที่ได้รับอนุญาตไปด้วย.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-014",
+    "category": "english",
+    "topic": "Adverbs",
+    "question": "Please record the package numbers ___ so that the audit team can read them.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "clear"
+      },
+      {
+        "label": "B",
+        "text": "clearly"
+      },
+      {
+        "label": "C",
+        "text": "clearness"
+      },
+      {
+        "label": "D",
+        "text": "clearest"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "คำที่ขยายกริยา record ต้องเป็นคำวิเศษณ์ clearly ไม่ใช่คำคุณศัพท์ clear.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-015",
+    "category": "english",
+    "topic": "Question tags",
+    "question": "The new procedures have reduced waiting times, ___?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "haven?t they"
+      },
+      {
+        "label": "B",
+        "text": "don?t they"
+      },
+      {
+        "label": "C",
+        "text": "didn?t they"
+      },
+      {
+        "label": "D",
+        "text": "have they"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ประโยคหลักเป็นบอกเล่าและใช้ auxiliary have กับประธาน they จึงเติม question tag ปฏิเสธว่า haven’t they.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-016",
+    "category": "english",
+    "topic": "Past perfect",
+    "question": "By the time the delegation arrived, the briefing ___ already ___.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "has / begun"
+      },
+      {
+        "label": "B",
+        "text": "was / beginning"
+      },
+      {
+        "label": "C",
+        "text": "had / begun"
+      },
+      {
+        "label": "D",
+        "text": "will / begin"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "การบรรยายที่เสร็จก่อนอีกเหตุการณ์หนึ่งในอดีตใช้ past perfect had begun.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-017",
+    "category": "english",
+    "topic": "Infinitives",
+    "question": "Applicants are advised ___ copies of every receipt.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "keep"
+      },
+      {
+        "label": "B",
+        "text": "keeping"
+      },
+      {
+        "label": "C",
+        "text": "to keep"
+      },
+      {
+        "label": "D",
+        "text": "kept"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "โครงสร้างคำแนะนำคือ advise + กรรม + to-infinitive จึงใช้ are advised to keep.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-018",
+    "category": "english",
+    "topic": "Countable nouns",
+    "question": "The revised process requires ___ forms than the previous one.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "less"
+      },
+      {
+        "label": "B",
+        "text": "fewer"
+      },
+      {
+        "label": "C",
+        "text": "little"
+      },
+      {
+        "label": "D",
+        "text": "fewest"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "forms เป็นคำนามนับได้พหูพจน์และมี than เปรียบเทียบจำนวน จึงใช้ fewer ไม่ใช่ less.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-019",
+    "category": "english",
+    "topic": "Inversion",
+    "question": "Rarely ___ such a large shipment inspected in a single morning.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "we see"
+      },
+      {
+        "label": "B",
+        "text": "do we see"
+      },
+      {
+        "label": "C",
+        "text": "we have saw"
+      },
+      {
+        "label": "D",
+        "text": "see we"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "เมื่อ Rarely ขึ้นต้นประโยคเพื่อเน้น ต้องสลับ auxiliary กับประธาน จึงเป็น Rarely do we see.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-020",
+    "category": "english",
+    "topic": "Result clauses",
+    "question": "The instructions were ___ detailed that every new employee could follow them.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "such"
+      },
+      {
+        "label": "B",
+        "text": "so"
+      },
+      {
+        "label": "C",
+        "text": "too"
+      },
+      {
+        "label": "D",
+        "text": "enough"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "รูปแบบบอกผลคือ so + adjective + that; detailed เป็นคำคุณศัพท์ จึงใช้ so detailed that.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-021",
+    "category": "english",
+    "topic": "Indirect questions",
+    "question": "Could you tell me where the records ___?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "are kept"
+      },
+      {
+        "label": "B",
+        "text": "are they kept"
+      },
+      {
+        "label": "C",
+        "text": "kept are"
+      },
+      {
+        "label": "D",
+        "text": "do they keep"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "คำถามทางอ้อมเรียงคำแบบประโยคบอกเล่า โดยให้ประธาน records มาก่อนกริยา are kept ซึ่งเป็น passive.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-022",
+    "category": "english",
+    "topic": "Parallel structure",
+    "question": "Before dispatch, staff must label the boxes, check the seals, and ___ the inventory sheet.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "sign"
+      },
+      {
+        "label": "B",
+        "text": "signing"
+      },
+      {
+        "label": "C",
+        "text": "to sign"
+      },
+      {
+        "label": "D",
+        "text": "signed"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "กริยาที่เชื่อมกันในรายการต้องมีรูปขนานกัน ได้แก่ label, check และ sign.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-023",
+    "category": "english",
+    "topic": "Phrasal verbs",
+    "question": "The agency will ___ a review of the cargo-handling procedure next month.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "carry out"
+      },
+      {
+        "label": "B",
+        "text": "look after"
+      },
+      {
+        "label": "C",
+        "text": "put off"
+      },
+      {
+        "label": "D",
+        "text": "turn down"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "carry out หมายถึงดำเนินการ จึงเข้ากับ review; look after คือดูแล, put off คือเลื่อน และ turn down คือปฏิเสธ.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-024",
+    "category": "english",
+    "topic": "Verb patterns",
+    "question": "Several graduates are interested in ___ for the customs-officer training program.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "apply"
+      },
+      {
+        "label": "B",
+        "text": "to apply"
+      },
+      {
+        "label": "C",
+        "text": "applying"
+      },
+      {
+        "label": "D",
+        "text": "applied"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "หลัง interested in คำว่า in เป็นบุพบท จึงตามด้วย gerund applying.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-025",
+    "category": "english",
+    "topic": "Present continuous",
+    "question": "The data-entry team ___ the new declarations at the moment.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "processes"
+      },
+      {
+        "label": "B",
+        "text": "processed"
+      },
+      {
+        "label": "C",
+        "text": "is processing"
+      },
+      {
+        "label": "D",
+        "text": "has process"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "at the moment บอกว่ากำลังเกิดขึ้นในขณะพูด จึงใช้ present continuous is processing.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-026",
+    "category": "english",
+    "topic": "Defining relative clauses",
+    "question": "The form ___ is used for temporary imports must be signed by the applicant.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "who"
+      },
+      {
+        "label": "B",
+        "text": "where"
+      },
+      {
+        "label": "C",
+        "text": "that"
+      },
+      {
+        "label": "D",
+        "text": "whose"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "that ใช้อ้างถึงสิ่งของอย่าง the form ใน defining relative clause เพื่อระบุว่าเป็นแบบฟอร์มใด.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-027",
+    "category": "english",
+    "topic": "Verb collocations",
+    "question": "The board will ___ a decision after reviewing all the evidence.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "do"
+      },
+      {
+        "label": "B",
+        "text": "make"
+      },
+      {
+        "label": "C",
+        "text": "take"
+      },
+      {
+        "label": "D",
+        "text": "put"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "คำที่ใช้ร่วมกันตามธรรมชาติคือ make a decision หมายถึงตัดสินใจ.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-028",
+    "category": "english",
+    "topic": "Quantifiers",
+    "question": "There is not ___ information on the label to identify the manufacturer.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "many"
+      },
+      {
+        "label": "B",
+        "text": "a few"
+      },
+      {
+        "label": "C",
+        "text": "much"
+      },
+      {
+        "label": "D",
+        "text": "several"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "information เป็นคำนามนับไม่ได้ และในประโยคปฏิเสธใช้ much เพื่อกล่าวถึงปริมาณ.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-029",
+    "category": "english",
+    "topic": "Adjective collocations",
+    "question": "Every imported product must be compliant ___ the applicable safety rules.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "to"
+      },
+      {
+        "label": "B",
+        "text": "with"
+      },
+      {
+        "label": "C",
+        "text": "for"
+      },
+      {
+        "label": "D",
+        "text": "by"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "สำนวนคือ compliant with หมายถึงเป็นไปตามกฎหรือข้อกำหนด.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-030",
+    "category": "english",
+    "topic": "Cleft sentences",
+    "question": "It was the night-shift team ___ discovered the missing entry in the log.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "which"
+      },
+      {
+        "label": "B",
+        "text": "whose"
+      },
+      {
+        "label": "C",
+        "text": "who"
+      },
+      {
+        "label": "D",
+        "text": "where"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "โครงสร้างเน้นบุคคลคือ It was + บุคคล + who + ประโยค จึงใช้ who กล่าวถึงทีมงาน.",
+    "sourceTitle": "British Council LearnEnglish Grammar reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/grammar",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-031",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "To ___ with the new safety rules, every carrier must provide a current license.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "comply"
+      },
+      {
+        "label": "B",
+        "text": "compare"
+      },
+      {
+        "label": "C",
+        "text": "compete"
+      },
+      {
+        "label": "D",
+        "text": "compose"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "comply with หมายถึงปฏิบัติตามกฎหรือข้อกำหนด จึงเหมาะกับ safety rules.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-032",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "The auditor found a ___ between the quantity listed on the form and the quantity in the warehouse.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "schedule"
+      },
+      {
+        "label": "B",
+        "text": "discrepancy"
+      },
+      {
+        "label": "C",
+        "text": "permission"
+      },
+      {
+        "label": "D",
+        "text": "forecast"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "discrepancy หมายถึงความไม่ตรงกันหรือความแตกต่างระหว่างข้อมูลสองชุด ซึ่งตรงกับจำนวนในแบบฟอร์มและในคลังสินค้า.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-033",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "Before approving the certificate, staff must ___ that the reference number is correct.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "verify"
+      },
+      {
+        "label": "B",
+        "text": "postpone"
+      },
+      {
+        "label": "C",
+        "text": "exchange"
+      },
+      {
+        "label": "D",
+        "text": "announce"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "verify หมายถึงตรวจสอบหรือยืนยันว่าข้อมูลถูกต้อง จึงเหมาะกับการตรวจหมายเลขอ้างอิง.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-034",
+    "category": "english",
+    "topic": "Trade vocabulary",
+    "question": "The ___ arrived at the port in three sealed containers.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "shipment"
+      },
+      {
+        "label": "B",
+        "text": "salary"
+      },
+      {
+        "label": "C",
+        "text": "committee"
+      },
+      {
+        "label": "D",
+        "text": "instruction"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "shipment หมายถึงสินค้าหรือของที่ส่งไปยังปลายทาง และในบริบทนี้มาถึงท่าเรือในตู้ปิดผนึก.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-035",
+    "category": "english",
+    "topic": "Trade vocabulary",
+    "question": "The laboratory determined that the brand-name watches were ___ copies.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "fragile"
+      },
+      {
+        "label": "B",
+        "text": "counterfeit"
+      },
+      {
+        "label": "C",
+        "text": "permanent"
+      },
+      {
+        "label": "D",
+        "text": "ordinary"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "counterfeit หมายถึงของปลอมที่ทำเลียนแบบของแท้ จึงใช้บรรยายสินค้าที่ทำให้ดูเหมือนนาฬิกาแบรนด์.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-036",
+    "category": "english",
+    "topic": "Workplace vocabulary",
+    "question": "The personnel file is ___ and may be viewed only by authorized staff.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "confidential"
+      },
+      {
+        "label": "B",
+        "text": "convenient"
+      },
+      {
+        "label": "C",
+        "text": "regional"
+      },
+      {
+        "label": "D",
+        "text": "visible"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "confidential หมายถึงเป็นความลับหรือจำกัดผู้มีสิทธิเข้าถึง จึงเหมาะกับแฟ้มที่ดูได้เฉพาะเจ้าหน้าที่ที่ได้รับอนุญาต.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-037",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "Wearing an identification badge is ___ for everyone entering the secure zone.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "optional"
+      },
+      {
+        "label": "B",
+        "text": "mandatory"
+      },
+      {
+        "label": "C",
+        "text": "temporary"
+      },
+      {
+        "label": "D",
+        "text": "distant"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "mandatory หมายถึงบังคับหรือจำเป็นต้องทำ ไม่ใช่ทางเลือก จึงเหมาะกับข้อกำหนดเรื่องบัตรประจำตัว.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-038",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "The manager asked the team to ___ the review because the cargo was needed for an urgent medical delivery.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "expedite"
+      },
+      {
+        "label": "B",
+        "text": "interrupt"
+      },
+      {
+        "label": "C",
+        "text": "withdraw"
+      },
+      {
+        "label": "D",
+        "text": "classify"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "expedite หมายถึงเร่งให้กระบวนการดำเนินเร็วขึ้น จึงเหมาะกับการขอให้ทีมเร่งการตรวจทบทวน.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-039",
+    "category": "english",
+    "topic": "Trade vocabulary",
+    "question": "The government may ___ an additional fee on goods that require special handling.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "impose"
+      },
+      {
+        "label": "B",
+        "text": "avoid"
+      },
+      {
+        "label": "C",
+        "text": "borrow"
+      },
+      {
+        "label": "D",
+        "text": "predict"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "impose a fee หมายถึงกำหนดหรือเรียกเก็บค่าธรรมเนียมเพิ่มเติม.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-040",
+    "category": "english",
+    "topic": "Workplace vocabulary",
+    "question": "Please ___ the original receipt in a safe place until the claim is settled.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "retain"
+      },
+      {
+        "label": "B",
+        "text": "remove"
+      },
+      {
+        "label": "C",
+        "text": "divide"
+      },
+      {
+        "label": "D",
+        "text": "replace"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "retain หมายถึงเก็บรักษาไว้ จึงสอดคล้องกับคำแนะนำให้เก็บใบเสร็จต้นฉบับจนกว่าการเรียกร้องจะเสร็จ.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-041",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "The evidence provided was not ___ to support the request for a refund.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "adequate"
+      },
+      {
+        "label": "B",
+        "text": "previous"
+      },
+      {
+        "label": "C",
+        "text": "narrow"
+      },
+      {
+        "label": "D",
+        "text": "polite"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "adequate หมายถึงเพียงพอหรือเหมาะสมต่อจุดประสงค์ หลักฐานที่ไม่เพียงพอย่อมสนับสนุนคำขอคืนเงินไม่ได้.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-042",
+    "category": "english",
+    "topic": "Time expressions",
+    "question": "The office was closed for three ___ days during the national holiday.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "consecutive"
+      },
+      {
+        "label": "B",
+        "text": "distant"
+      },
+      {
+        "label": "C",
+        "text": "optional"
+      },
+      {
+        "label": "D",
+        "text": "private"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "consecutive หมายถึงต่อเนื่องกันโดยไม่มีวันคั่น จึงใช้บอกจำนวนวันที่สำนักงานปิดติดกัน.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-043",
+    "category": "english",
+    "topic": "Trade vocabulary",
+    "question": "Travelers must ___ any goods that exceed the duty-free allowance.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "declare"
+      },
+      {
+        "label": "B",
+        "text": "repair"
+      },
+      {
+        "label": "C",
+        "text": "deliver"
+      },
+      {
+        "label": "D",
+        "text": "reserve"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "declare goods หมายถึงแจ้งหรือสำแดงสินค้าแก่เจ้าหน้าที่ โดยเฉพาะสินค้าที่เกินปริมาณปลอดภาษีตามบริบท.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-044",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "Small educational samples may be ___ from the import fee if they meet the stated conditions.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "exempt"
+      },
+      {
+        "label": "B",
+        "text": "aware"
+      },
+      {
+        "label": "C",
+        "text": "suitable"
+      },
+      {
+        "label": "D",
+        "text": "familiar"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "exempt from หมายถึงได้รับยกเว้นจากสิ่งที่ระบุ เช่น ค่าธรรมเนียม โดยประโยคกำหนดว่าต้องเป็นไปตามเงื่อนไข.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-045",
+    "category": "english",
+    "topic": "Workplace vocabulary",
+    "question": "After the inspection, the officer used the tracking code to ___ the original application.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "retrieve"
+      },
+      {
+        "label": "B",
+        "text": "prevent"
+      },
+      {
+        "label": "C",
+        "text": "operate"
+      },
+      {
+        "label": "D",
+        "text": "consume"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "retrieve หมายถึงค้นหาและนำข้อมูลหรือสิ่งของกลับมา เจ้าหน้าที่ใช้รหัสติดตามเพื่อค้นหาใบสมัครเดิม.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-046",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "The permit is ___ and will remain valid only until the full assessment is complete.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "provisional"
+      },
+      {
+        "label": "B",
+        "text": "annual"
+      },
+      {
+        "label": "C",
+        "text": "accurate"
+      },
+      {
+        "label": "D",
+        "text": "domestic"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "provisional หมายถึงชั่วคราวหรือมีผลระหว่างรอการพิจารณาขั้นสุดท้าย ซึ่งตรงกับใบอนุญาตที่ใช้ได้จนกว่าการประเมินจะเสร็จ.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-047",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "The review panel will ___ the risk associated with each category of goods.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "assess"
+      },
+      {
+        "label": "B",
+        "text": "attach"
+      },
+      {
+        "label": "C",
+        "text": "attend"
+      },
+      {
+        "label": "D",
+        "text": "amuse"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "assess หมายถึงประเมินระดับหรือความสำคัญของสิ่งใด จึงใช้กับการประเมินความเสี่ยงของสินค้าแต่ละประเภท.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-048",
+    "category": "english",
+    "topic": "Places and directions",
+    "question": "The driver was asked to wait in the ___ of the inspection building.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "vicinity"
+      },
+      {
+        "label": "B",
+        "text": "version"
+      },
+      {
+        "label": "C",
+        "text": "vacancy"
+      },
+      {
+        "label": "D",
+        "text": "victory"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "vicinity หมายถึงบริเวณใกล้เคียงสถานที่หนึ่ง จึงเหมาะกับการบอกให้คนขับรอใกล้อาคารตรวจ.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-049",
+    "category": "english",
+    "topic": "Time expressions",
+    "question": "Each ___ report summarizes the office?s activities from January through December.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "annual"
+      },
+      {
+        "label": "B",
+        "text": "daily"
+      },
+      {
+        "label": "C",
+        "text": "initial"
+      },
+      {
+        "label": "D",
+        "text": "occasional"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "annual หมายถึงประจำปีหรือเกิดขึ้นปีละครั้ง รายงานที่สรุปกิจกรรมตั้งแต่มกราคมถึงธันวาคมจึงเป็นรายงานประจำปี.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-050",
+    "category": "english",
+    "topic": "Trade vocabulary",
+    "question": "Fresh water was ___ on the island, so the team had to bring extra supplies.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "scarce"
+      },
+      {
+        "label": "B",
+        "text": "smooth"
+      },
+      {
+        "label": "C",
+        "text": "loyal"
+      },
+      {
+        "label": "D",
+        "text": "exact"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "scarce หมายถึงมีอยู่น้อยหรือหายาก น้ำจืดที่มีน้อยจึงทำให้ทีมต้องนำเสบียงเพิ่ม.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-051",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "Officers will ___ the cargo seals before allowing the vehicle to leave.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "inspect"
+      },
+      {
+        "label": "B",
+        "text": "invent"
+      },
+      {
+        "label": "C",
+        "text": "include"
+      },
+      {
+        "label": "D",
+        "text": "invite"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "inspect หมายถึงตรวจดูอย่างละเอียด เจ้าหน้าที่จึง inspect ซีลสินค้าก่อนอนุญาตให้รถออก.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-052",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "A person who knowingly provides false information may be ___ for a penalty under the regulation.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "liable"
+      },
+      {
+        "label": "B",
+        "text": "likely"
+      },
+      {
+        "label": "C",
+        "text": "local"
+      },
+      {
+        "label": "D",
+        "text": "loose"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "liable for หมายถึงอาจต้องรับผิดหรือรับโทษตามที่กำหนด ประโยคกล่าวถึงความรับผิดจากการให้ข้อมูลเท็จโดยเจตนา.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-053",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "The applicant submitted a request to ___ the delivery address on the permit.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "amend"
+      },
+      {
+        "label": "B",
+        "text": "admit"
+      },
+      {
+        "label": "C",
+        "text": "avoid"
+      },
+      {
+        "label": "D",
+        "text": "attach"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "amend หมายถึงแก้ไขข้อมูลหรือเอกสารอย่างเป็นทางการ จึงใช้กับการเปลี่ยนที่อยู่จัดส่งในใบอนุญาต.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-054",
+    "category": "english",
+    "topic": "Administrative vocabulary",
+    "question": "The notice will ___ the storage of unclaimed parcels in the corridor.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "prohibit"
+      },
+      {
+        "label": "B",
+        "text": "provide"
+      },
+      {
+        "label": "C",
+        "text": "produce"
+      },
+      {
+        "label": "D",
+        "text": "persuade"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "prohibit หมายถึงห้ามอย่างเป็นทางการ จึงเหมาะกับประกาศห้ามเก็บพัสดุที่ไม่มีผู้รับไว้ในทางเดิน.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-055",
+    "category": "english",
+    "topic": "Eligibility vocabulary",
+    "question": "Only candidates who meet the age and education requirements are ___ to apply.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "eligible"
+      },
+      {
+        "label": "B",
+        "text": "available"
+      },
+      {
+        "label": "C",
+        "text": "capable"
+      },
+      {
+        "label": "D",
+        "text": "similar"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "eligible to apply หมายถึงมีคุณสมบัติตามเกณฑ์และมีสิทธิสมัคร จึงตรงกับผู้สมัครที่ผ่านข้อกำหนดอายุและการศึกษา.",
+    "sourceTitle": "British Council LearnEnglish Vocabulary reference (URL not verified)",
+    "sourceUrl": "https://learnenglish.britishcouncil.org/vocabulary",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-056",
+    "category": "english",
+    "topic": "Reading comprehension - main idea",
+    "question": "Reading passage: At Riverside Checkpoint, a new appointment system began on 1 June. Importers who book online receive a time window, but they must still present the original invoice and packing list at the document desk. Walk-in visitors are accepted only after scheduled appointments have been served. On the first Monday, a network outage delayed online check-in for 40 minutes. Staff then recorded arrivals on paper and entered them into the system after service resumed. The checkpoint asks visitors to arrive no more than 15 minutes before their appointment because the waiting area is small.\nWhat is the passage mainly about?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "A new appointment and document process at a checkpoint"
+      },
+      {
+        "label": "B",
+        "text": "A plan to enlarge a checkpoint waiting room"
+      },
+      {
+        "label": "C",
+        "text": "The duties of an invoice-writing company"
+      },
+      {
+        "label": "D",
+        "text": "A decision to end all walk-in service"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ใจความหลักคือสำนักงานเริ่มใช้ระบบนัดหมายและกำหนดขั้นตอนยื่นเอกสาร รวมถึงวิธีรับมือเมื่อระบบขัดข้อง. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-057",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: At Riverside Checkpoint, a new appointment system began on 1 June. Importers who book online receive a time window, but they must still present the original invoice and packing list at the document desk. Walk-in visitors are accepted only after scheduled appointments have been served. On the first Monday, a network outage delayed online check-in for 40 minutes. Staff then recorded arrivals on paper and entered them into the system after service resumed. The checkpoint asks visitors to arrive no more than 15 minutes before their appointment because the waiting area is small.\nWhich documents must an importer present at the document desk?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "A copy of the appointment email only"
+      },
+      {
+        "label": "B",
+        "text": "The original invoice and packing list"
+      },
+      {
+        "label": "C",
+        "text": "A driver?s license and insurance card"
+      },
+      {
+        "label": "D",
+        "text": "A paper record of the network outage"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ผู้นำเข้าต้องแสดงใบแจ้งหนี้ฉบับจริงและรายการบรรจุหีบห่อที่โต๊ะเอกสาร ตามที่ระบุไว้ในบทอ่าน. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-058",
+    "category": "english",
+    "topic": "Reading comprehension - inference",
+    "question": "Reading passage: At Riverside Checkpoint, a new appointment system began on 1 June. Importers who book online receive a time window, but they must still present the original invoice and packing list at the document desk. Walk-in visitors are accepted only after scheduled appointments have been served. On the first Monday, a network outage delayed online check-in for 40 minutes. Staff then recorded arrivals on paper and entered them into the system after service resumed. The checkpoint asks visitors to arrive no more than 15 minutes before their appointment because the waiting area is small.\nWhy were arrivals recorded on paper on the first Monday?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The document desk had run out of forms."
+      },
+      {
+        "label": "B",
+        "text": "The online system was unavailable for a time."
+      },
+      {
+        "label": "C",
+        "text": "The checkpoint had changed its opening hours."
+      },
+      {
+        "label": "D",
+        "text": "Walk-in visitors had priority that day."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ระบบเครือข่ายขัดข้อง ทำให้เช็กอินออนไลน์ล่าช้า เจ้าหน้าที่จึงจดเวลามาถึงบนกระดาษแล้วบันทึกเข้าระบบภายหลัง. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-059",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: At Riverside Checkpoint, a new appointment system began on 1 June. Importers who book online receive a time window, but they must still present the original invoice and packing list at the document desk. Walk-in visitors are accepted only after scheduled appointments have been served. On the first Monday, a network outage delayed online check-in for 40 minutes. Staff then recorded arrivals on paper and entered them into the system after service resumed. The checkpoint asks visitors to arrive no more than 15 minutes before their appointment because the waiting area is small.\nWhen may walk-in visitors be accepted?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Before any scheduled appointment"
+      },
+      {
+        "label": "B",
+        "text": "Only after scheduled appointments have been served"
+      },
+      {
+        "label": "C",
+        "text": "At any time if they arrive early"
+      },
+      {
+        "label": "D",
+        "text": "Only during a network outage"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "บทอ่านระบุว่ารับผู้ที่ไม่ได้นัดหลังจากให้บริการผู้ที่มีนัดหมายแล้วเท่านั้น. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-060",
+    "category": "english",
+    "topic": "Reading comprehension - purpose",
+    "question": "Reading passage: At Riverside Checkpoint, a new appointment system began on 1 June. Importers who book online receive a time window, but they must still present the original invoice and packing list at the document desk. Walk-in visitors are accepted only after scheduled appointments have been served. On the first Monday, a network outage delayed online check-in for 40 minutes. Staff then recorded arrivals on paper and entered them into the system after service resumed. The checkpoint asks visitors to arrive no more than 15 minutes before their appointment because the waiting area is small.\nWhy does the checkpoint ask visitors not to arrive more than 15 minutes early?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "To give staff time to inspect the network"
+      },
+      {
+        "label": "B",
+        "text": "Because the waiting area has limited space"
+      },
+      {
+        "label": "C",
+        "text": "Because invoices expire after 15 minutes"
+      },
+      {
+        "label": "D",
+        "text": "To ensure walk-in visitors are served first"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "บทอ่านให้เหตุผลว่าพื้นที่รอมีขนาดเล็ก จึงขอให้ผู้มาติดต่อมาไม่เกิน 15 นาทีก่อนเวลานัด. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-061",
+    "category": "english",
+    "topic": "Reading comprehension - main idea",
+    "question": "Reading passage: The East Gate office introduced a reusable document tray for brokers. Each tray carries a numbered tag and may be borrowed at the reception desk without a fee. The borrower writes a name and telephone number in the register and returns the tray before leaving the building. In a six-week trial, staff counted 120 fewer disposable folders in the office supply room than during the previous six weeks. The office will continue the trial through September and will consider adding trays at the other gates if returns remain reliable.\nWhat is the main purpose of the reusable tray trial?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "To reduce the use of disposable folders"
+      },
+      {
+        "label": "B",
+        "text": "To charge brokers for office supplies"
+      },
+      {
+        "label": "C",
+        "text": "To replace the reception desk register"
+      },
+      {
+        "label": "D",
+        "text": "To limit the number of people entering East Gate"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การทดลองใช้ถาดที่นำกลับมาใช้ได้มีเป้าหมายลดการใช้แฟ้มแบบใช้แล้วทิ้ง ซึ่งพบว่ามีจำนวนน้อยลงในช่วงทดลอง. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-062",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: The East Gate office introduced a reusable document tray for brokers. Each tray carries a numbered tag and may be borrowed at the reception desk without a fee. The borrower writes a name and telephone number in the register and returns the tray before leaving the building. In a six-week trial, staff counted 120 fewer disposable folders in the office supply room than during the previous six weeks. The office will continue the trial through September and will consider adding trays at the other gates if returns remain reliable.\nWhat information must a borrower enter in the register?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The tray?s purchase price and color"
+      },
+      {
+        "label": "B",
+        "text": "A name and telephone number"
+      },
+      {
+        "label": "C",
+        "text": "The number of folders used each day"
+      },
+      {
+        "label": "D",
+        "text": "The name of a supervisor at another gate"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ผู้ยืมต้องลงชื่อและหมายเลขโทรศัพท์ไว้ในทะเบียนตามข้อกำหนดของการยืมถาด. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-063",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: The East Gate office introduced a reusable document tray for brokers. Each tray carries a numbered tag and may be borrowed at the reception desk without a fee. The borrower writes a name and telephone number in the register and returns the tray before leaving the building. In a six-week trial, staff counted 120 fewer disposable folders in the office supply room than during the previous six weeks. The office will continue the trial through September and will consider adding trays at the other gates if returns remain reliable.\nHow many fewer disposable folders were counted during the trial period?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "12"
+      },
+      {
+        "label": "B",
+        "text": "60"
+      },
+      {
+        "label": "C",
+        "text": "120"
+      },
+      {
+        "label": "D",
+        "text": "September"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ผลการนับในช่วงทดลองพบว่าแฟ้มใช้แล้วทิ้งมีน้อยกว่าช่วงก่อนหน้า 120 แฟ้ม. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-064",
+    "category": "english",
+    "topic": "Reading comprehension - inference",
+    "question": "Reading passage: The East Gate office introduced a reusable document tray for brokers. Each tray carries a numbered tag and may be borrowed at the reception desk without a fee. The borrower writes a name and telephone number in the register and returns the tray before leaving the building. In a six-week trial, staff counted 120 fewer disposable folders in the office supply room than during the previous six weeks. The office will continue the trial through September and will consider adding trays at the other gates if returns remain reliable.\nWhat will influence whether trays are added at other gates?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Whether borrowers return the trays reliably"
+      },
+      {
+        "label": "B",
+        "text": "Whether the trays have different colors"
+      },
+      {
+        "label": "C",
+        "text": "Whether September has fewer working days"
+      },
+      {
+        "label": "D",
+        "text": "Whether brokers request disposable folders"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สำนักงานจะพิจารณาเพิ่มถาดที่ประตูอื่น หากผู้ยืมยังคืนถาดได้อย่างสม่ำเสมอ. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-065",
+    "category": "english",
+    "topic": "Reading comprehension - vocabulary in context",
+    "question": "Reading passage: The East Gate office introduced a reusable document tray for brokers. Each tray carries a numbered tag and may be borrowed at the reception desk without a fee. The borrower writes a name and telephone number in the register and returns the tray before leaving the building. In a six-week trial, staff counted 120 fewer disposable folders in the office supply room than during the previous six weeks. The office will continue the trial through September and will consider adding trays at the other gates if returns remain reliable.\nIn the passage, the word ?borrowed? most nearly means ___.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "taken temporarily with an expectation of return"
+      },
+      {
+        "label": "B",
+        "text": "given away permanently"
+      },
+      {
+        "label": "C",
+        "text": "sold at a reduced price"
+      },
+      {
+        "label": "D",
+        "text": "repaired by the reception staff"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "บริบทบอกว่าต้องคืนถาดก่อนออกจากอาคาร ดังนั้น borrowed หมายถึงนำไปใช้ชั่วคราวโดยคาดว่าจะคืน. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-066",
+    "category": "english",
+    "topic": "Reading comprehension - main idea",
+    "question": "Reading passage: A customs training unit tested a short digital course on identifying altered invoices. Participants completed a 20-minute lesson and then reviewed six sample documents. The course did not replace supervised practice; instead, it gave trainees a shared set of terms for describing suspicious features. In feedback forms, 18 of 22 trainees said the examples were useful, while four asked for more practice with handwritten records. The unit plans to add a handwritten-document module before offering the course to the next intake.\nWhich statement best summarizes the passage?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "A digital lesson was tested and will be expanded using trainee feedback"
+      },
+      {
+        "label": "B",
+        "text": "A course replaced all supervised customs practice"
+      },
+      {
+        "label": "C",
+        "text": "Trainees refused to review sample documents"
+      },
+      {
+        "label": "D",
+        "text": "The unit stopped teaching invoice inspection"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ใจความกล่าวถึงการทดลองหลักสูตรดิจิทัล ผลตอบรับจากผู้เรียน และการเพิ่มหัวข้อฝึกตามข้อเสนอแนะ. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-067",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: A customs training unit tested a short digital course on identifying altered invoices. Participants completed a 20-minute lesson and then reviewed six sample documents. The course did not replace supervised practice; instead, it gave trainees a shared set of terms for describing suspicious features. In feedback forms, 18 of 22 trainees said the examples were useful, while four asked for more practice with handwritten records. The unit plans to add a handwritten-document module before offering the course to the next intake.\nHow long was the digital lesson?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Six minutes"
+      },
+      {
+        "label": "B",
+        "text": "Eighteen minutes"
+      },
+      {
+        "label": "C",
+        "text": "Twenty minutes"
+      },
+      {
+        "label": "D",
+        "text": "Twenty-two minutes"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "บทอ่านระบุชัดว่าบทเรียนใช้เวลา 20 นาที. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-068",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: A customs training unit tested a short digital course on identifying altered invoices. Participants completed a 20-minute lesson and then reviewed six sample documents. The course did not replace supervised practice; instead, it gave trainees a shared set of terms for describing suspicious features. In feedback forms, 18 of 22 trainees said the examples were useful, while four asked for more practice with handwritten records. The unit plans to add a handwritten-document module before offering the course to the next intake.\nHow many trainees requested more practice with handwritten records?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Four"
+      },
+      {
+        "label": "B",
+        "text": "Six"
+      },
+      {
+        "label": "C",
+        "text": "Eighteen"
+      },
+      {
+        "label": "D",
+        "text": "Twenty-two"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "จากผู้เข้าอบรม 22 คน มี 4 คนขอฝึกอ่านบันทึกที่เขียนด้วยมือเพิ่มเติม. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-069",
+    "category": "english",
+    "topic": "Reading comprehension - inference",
+    "question": "Reading passage: A customs training unit tested a short digital course on identifying altered invoices. Participants completed a 20-minute lesson and then reviewed six sample documents. The course did not replace supervised practice; instead, it gave trainees a shared set of terms for describing suspicious features. In feedback forms, 18 of 22 trainees said the examples were useful, while four asked for more practice with handwritten records. The unit plans to add a handwritten-document module before offering the course to the next intake.\nWhy does the unit plan to add a handwritten-document module?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Some trainees asked for more practice with handwritten records"
+      },
+      {
+        "label": "B",
+        "text": "The sample documents contained no altered invoices"
+      },
+      {
+        "label": "C",
+        "text": "The digital course lasted longer than planned"
+      },
+      {
+        "label": "D",
+        "text": "Supervised practice is no longer available"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หน่วยงานวางแผนเพิ่มหัวข้อเอกสารเขียนมือเพื่อตอบสนองผู้เข้าอบรมที่ขอฝึกเรื่องนี้มากขึ้น. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-070",
+    "category": "english",
+    "topic": "Reading comprehension - purpose",
+    "question": "Reading passage: A customs training unit tested a short digital course on identifying altered invoices. Participants completed a 20-minute lesson and then reviewed six sample documents. The course did not replace supervised practice; instead, it gave trainees a shared set of terms for describing suspicious features. In feedback forms, 18 of 22 trainees said the examples were useful, while four asked for more practice with handwritten records. The unit plans to add a handwritten-document module before offering the course to the next intake.\nAccording to the passage, what role does the course play in relation to supervised practice?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "It replaces it completely"
+      },
+      {
+        "label": "B",
+        "text": "It complements it but does not replace it"
+      },
+      {
+        "label": "C",
+        "text": "It is offered only after retirement"
+      },
+      {
+        "label": "D",
+        "text": "It prevents trainees from using shared terminology"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "หลักสูตรช่วยให้ผู้เรียนมีคำศัพท์ร่วมกัน แต่บทอ่านระบุชัดว่าไม่ได้ใช้แทนการฝึกภายใต้การดูแล. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-071",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: At the provincial cargo center, a pilot project assigns a color-coded lane to each type of inspection. Blue signs direct vehicles carrying perishable food to the temperature-check area; green signs lead to the general document desk. Drivers must follow the signs but should not leave their vehicles until an officer gives instructions. During the first two weeks, the center recorded fewer vehicles in the wrong queue. It also found that some drivers could not see the signs at night, so reflective panels will be installed before the pilot is evaluated at the end of the quarter.\nWhich lane is intended for vehicles carrying perishable food?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "The blue-sign lane"
+      },
+      {
+        "label": "B",
+        "text": "The green-sign lane"
+      },
+      {
+        "label": "C",
+        "text": "The lane nearest the exit"
+      },
+      {
+        "label": "D",
+        "text": "A lane selected by each driver"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "รถที่บรรทุกอาหารเน่าเสียง่ายต้องใช้ช่องทางที่มีป้ายสีน้ำเงิน ซึ่งนำไปยังพื้นที่ตรวจอุณหภูมิ. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-072",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: At the provincial cargo center, a pilot project assigns a color-coded lane to each type of inspection. Blue signs direct vehicles carrying perishable food to the temperature-check area; green signs lead to the general document desk. Drivers must follow the signs but should not leave their vehicles until an officer gives instructions. During the first two weeks, the center recorded fewer vehicles in the wrong queue. It also found that some drivers could not see the signs at night, so reflective panels will be installed before the pilot is evaluated at the end of the quarter.\nWhat should drivers do after following the signs?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Leave their vehicles immediately"
+      },
+      {
+        "label": "B",
+        "text": "Wait for an officer?s instructions before leaving their vehicles"
+      },
+      {
+        "label": "C",
+        "text": "Move to the general desk regardless of cargo"
+      },
+      {
+        "label": "D",
+        "text": "Turn off all signs at the center"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ผู้ขับต้องอยู่ในรถจนกว่าเจ้าหน้าที่จะให้คำแนะนำ จึงไม่ควรลงจากรถทันทีหลังตามป้าย. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-073",
+    "category": "english",
+    "topic": "Reading comprehension - result",
+    "question": "Reading passage: At the provincial cargo center, a pilot project assigns a color-coded lane to each type of inspection. Blue signs direct vehicles carrying perishable food to the temperature-check area; green signs lead to the general document desk. Drivers must follow the signs but should not leave their vehicles until an officer gives instructions. During the first two weeks, the center recorded fewer vehicles in the wrong queue. It also found that some drivers could not see the signs at night, so reflective panels will be installed before the pilot is evaluated at the end of the quarter.\nWhat improvement was recorded during the first two weeks?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Fewer vehicles entered the wrong queue"
+      },
+      {
+        "label": "B",
+        "text": "All inspections were completed at night"
+      },
+      {
+        "label": "C",
+        "text": "The center eliminated document checks"
+      },
+      {
+        "label": "D",
+        "text": "Drivers no longer needed signs"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ผลที่บันทึกในสองสัปดาห์แรกคือมีรถเข้าคิวผิดน้อยลง. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-074",
+    "category": "english",
+    "topic": "Reading comprehension - inference",
+    "question": "Reading passage: At the provincial cargo center, a pilot project assigns a color-coded lane to each type of inspection. Blue signs direct vehicles carrying perishable food to the temperature-check area; green signs lead to the general document desk. Drivers must follow the signs but should not leave their vehicles until an officer gives instructions. During the first two weeks, the center recorded fewer vehicles in the wrong queue. It also found that some drivers could not see the signs at night, so reflective panels will be installed before the pilot is evaluated at the end of the quarter.\nWhy will reflective panels be installed?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Some drivers had difficulty seeing signs at night"
+      },
+      {
+        "label": "B",
+        "text": "The food inspection area will be moved"
+      },
+      {
+        "label": "C",
+        "text": "The green signs were directing cars correctly"
+      },
+      {
+        "label": "D",
+        "text": "The pilot project has already been cancelled"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "บทอ่านระบุว่าผู้ขับบางคนมองป้ายไม่เห็นในเวลากลางคืน จึงจะติดแผ่นสะท้อนแสงเพื่อช่วยให้มองเห็น. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-075",
+    "category": "english",
+    "topic": "Reading comprehension - vocabulary in context",
+    "question": "Reading passage: At the provincial cargo center, a pilot project assigns a color-coded lane to each type of inspection. Blue signs direct vehicles carrying perishable food to the temperature-check area; green signs lead to the general document desk. Drivers must follow the signs but should not leave their vehicles until an officer gives instructions. During the first two weeks, the center recorded fewer vehicles in the wrong queue. It also found that some drivers could not see the signs at night, so reflective panels will be installed before the pilot is evaluated at the end of the quarter.\nIn the passage, ?perishable? most nearly describes goods that ___.",
+    "choices": [
+      {
+        "label": "A",
+        "text": "can spoil if not kept under suitable conditions"
+      },
+      {
+        "label": "B",
+        "text": "are prohibited in every country"
+      },
+      {
+        "label": "C",
+        "text": "are made only from metal"
+      },
+      {
+        "label": "D",
+        "text": "must always be inspected at night"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "perishable หมายถึงเน่าเสียได้หากไม่ได้เก็บในสภาพที่เหมาะสม จึงต้องตรวจอุณหภูมิ. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-076",
+    "category": "english",
+    "topic": "Reading comprehension - purpose",
+    "question": "Reading passage: The Customs Learning Center opened a small reference library for staff preparing for promotion examinations. It is open from 8:30 a.m. to 4:30 p.m. on weekdays, and users may borrow up to two books for seven days. Reference dictionaries must stay in the library. Staff can suggest new titles by placing a note in the box near the entrance; the librarian reviews suggestions at the end of each month. The center has set aside a quiet table for group study, but users are asked to reserve it at least one day in advance.\nWho is the reference library primarily intended to support?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Staff preparing for promotion examinations"
+      },
+      {
+        "label": "B",
+        "text": "Visitors waiting for cargo inspection"
+      },
+      {
+        "label": "C",
+        "text": "Authors publishing dictionaries"
+      },
+      {
+        "label": "D",
+        "text": "Drivers applying for parking permits"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ห้องสมุดนี้จัดตั้งขึ้นเพื่อสนับสนุนเจ้าหน้าที่ที่กำลังเตรียมตัวสอบเลื่อนตำแหน่ง. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-077",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: The Customs Learning Center opened a small reference library for staff preparing for promotion examinations. It is open from 8:30 a.m. to 4:30 p.m. on weekdays, and users may borrow up to two books for seven days. Reference dictionaries must stay in the library. Staff can suggest new titles by placing a note in the box near the entrance; the librarian reviews suggestions at the end of each month. The center has set aside a quiet table for group study, but users are asked to reserve it at least one day in advance.\nHow many books may a user borrow at one time?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "One"
+      },
+      {
+        "label": "B",
+        "text": "Two"
+      },
+      {
+        "label": "C",
+        "text": "Seven"
+      },
+      {
+        "label": "D",
+        "text": "There is no limit"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ผู้ใช้ยืมหนังสือได้ไม่เกินสองเล่มในแต่ละครั้ง และยืมได้เจ็ดวัน. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-078",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: The Customs Learning Center opened a small reference library for staff preparing for promotion examinations. It is open from 8:30 a.m. to 4:30 p.m. on weekdays, and users may borrow up to two books for seven days. Reference dictionaries must stay in the library. Staff can suggest new titles by placing a note in the box near the entrance; the librarian reviews suggestions at the end of each month. The center has set aside a quiet table for group study, but users are asked to reserve it at least one day in advance.\nWhich item must remain in the library?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "A reference dictionary"
+      },
+      {
+        "label": "B",
+        "text": "Any book borrowed for seven days"
+      },
+      {
+        "label": "C",
+        "text": "A note suggesting a new title"
+      },
+      {
+        "label": "D",
+        "text": "A promotion examination paper"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "พจนานุกรมอ้างอิงต้องอยู่ในห้องสมุด จึงไม่สามารถนำออกไปยืมได้. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-079",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: The Customs Learning Center opened a small reference library for staff preparing for promotion examinations. It is open from 8:30 a.m. to 4:30 p.m. on weekdays, and users may borrow up to two books for seven days. Reference dictionaries must stay in the library. Staff can suggest new titles by placing a note in the box near the entrance; the librarian reviews suggestions at the end of each month. The center has set aside a quiet table for group study, but users are asked to reserve it at least one day in advance.\nWhen does the librarian review suggestions for new titles?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Every weekday morning"
+      },
+      {
+        "label": "B",
+        "text": "At the end of each month"
+      },
+      {
+        "label": "C",
+        "text": "After each book is returned"
+      },
+      {
+        "label": "D",
+        "text": "Once every seven days"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "บรรณารักษ์ทบทวนข้อเสนอแนะเรื่องหนังสือใหม่เมื่อสิ้นเดือนของแต่ละเดือน. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "ENG-080",
+    "category": "english",
+    "topic": "Reading comprehension - detail",
+    "question": "Reading passage: The Customs Learning Center opened a small reference library for staff preparing for promotion examinations. It is open from 8:30 a.m. to 4:30 p.m. on weekdays, and users may borrow up to two books for seven days. Reference dictionaries must stay in the library. Staff can suggest new titles by placing a note in the box near the entrance; the librarian reviews suggestions at the end of each month. The center has set aside a quiet table for group study, but users are asked to reserve it at least one day in advance.\nHow far in advance should staff reserve the group-study table?",
+    "choices": [
+      {
+        "label": "A",
+        "text": "At least one day"
+      },
+      {
+        "label": "B",
+        "text": "Exactly seven days"
+      },
+      {
+        "label": "C",
+        "text": "Only at the end of the month"
+      },
+      {
+        "label": "D",
+        "text": "No reservation is needed"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ผู้ใช้ต้องจองโต๊ะอ่านหนังสือกลุ่มล่วงหน้าอย่างน้อยหนึ่งวัน. ข้อความอ่านและคำถามแต่งขึ้นใหม่ ไม่ได้คัดลอกจากแหล่งตีพิมพ์ และไม่ใช่ข้อมูลกฎระเบียบที่ยืนยันจากแหล่งภายนอก.",
+    "sourceTitle": "Newly authored practice passage (not published)",
+    "sourceUrl": "",
+    "sourceCheckedAt": null
+  }
+]

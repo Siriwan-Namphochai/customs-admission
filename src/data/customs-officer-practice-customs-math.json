@@ -1,0 +1,1162 @@
+[
+  {
+    "id": "GEN-001",
+    "category": "customs_trade",
+    "topic": "บทบาทกรมศุลกากร",
+    "question": "ภารกิจหลักร่วมของกรมศุลกากรในการควบคุมการค้าต่างประเทศคือข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "กำหนดราคาและผลตอบแทนให้ผู้ส่งออกในทุกประเทศ"
+      },
+      {
+        "label": "B",
+        "text": "จัดเก็บอากรและภาษีและดูแลการปฏิบัติตามกฎหมายศุลกากร"
+      },
+      {
+        "label": "C",
+        "text": "จัดทำและบริหารบัญชีงบประมาณของทุกรัฐวิสาหกิจ"
+      },
+      {
+        "label": "D",
+        "text": "ออกหนังสือเดินทางและวีซ่าแก่บุคคล"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "กรมศุลกากรมีหน้าที่เกี่ยวข้องกับพิธีการนำเข้าและส่งออก การจัดเก็บอากรและภาษีตามกฎหมาย และการควบคุมสินค้าข้ามแดนตามอำนาจหน้าที่ที่กฎหมายกำหนด",
+    "sourceTitle": "กรมศุลกากร — พันธกิจและภารกิจ",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-002",
+    "category": "customs_trade",
+    "topic": "การสำแดงสินค้า",
+    "question": "เอกสารสำคัญที่ผู้นำเข้าหรือผู้ส่งออกใช้แจ้งรายการสินค้า วิธีนำเข้าหรือส่งออกต่อศุลกากรเรียกว่าอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ใบแจ้งหนี้พาณิชย์"
+      },
+      {
+        "label": "B",
+        "text": "ใบขนสินค้าขาเข้า/ขาออก"
+      },
+      {
+        "label": "C",
+        "text": "ตั๋วสัญญาใช้เงิน"
+      },
+      {
+        "label": "D",
+        "text": "บันทึกข้อตกลงหุ้นส่วน"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ใบขนสินค้าขาเข้าและขาออกใช้สำแดงรายละเอียดสินค้า จำนวน ราคา ต้นทางปลายทาง และข้อมูลที่เกี่ยวข้องต่อเจ้าหน้าที่ศุลกากรเพื่อขอผ่านพิธีการ",
+    "sourceTitle": "กรมศุลกากร — แบบและพิธีการศุลกากร",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-003",
+    "category": "customs_trade",
+    "topic": "พิกัดอัตราศุลกากร",
+    "question": "ระบบพิกัดฮาร์โมไนซ์ (Harmonized System หรือ HS) ถูกออกแบบเพื่อทำหน้าที่หลักอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "จัดหมวดสินค้าสำหรับใช้ชื่อสินค้าและจัดเก็บสถิติการค้าระหว่างประเทศ"
+      },
+      {
+        "label": "B",
+        "text": "กำหนดจำนวนอากรศุลกากรของแต่ละประเทศโดยตรง"
+      },
+      {
+        "label": "C",
+        "text": "คุมระดับราคาเดียวกันสำหรับร้านค้าทั่วโลก"
+      },
+      {
+        "label": "D",
+        "text": "รับรองคุณภาพผลิตภัณฑ์ทางการแพทย์"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "HS เป็นระบบจำแนกสินค้าระหว่างประเทศด้วยรหัสชุดตัวเลข โดยแต่ละรหัสอธิบายประเภทหรือหมวดสินค้าเพื่อใช้ในอากร การควบคุม และสถิติการค้า",
+    "sourceTitle": "WCO — Harmonized System",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "GEN-004",
+    "category": "customs_trade",
+    "topic": "การจำแนกสินค้า",
+    "question": "ข้อใดเป็นหลักสำคัญในการจำแนกสินค้าตามพิกัดฮาร์โมไนซ์",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เลือกพิกัดจากชื่อร้านค้าที่ขายสินค้า"
+      },
+      {
+        "label": "B",
+        "text": "พิจารณาสภาพ คุณสมบัติ วัตถุประสงค์ และกฎ/บันทึกย่อที่เกี่ยวข้อง"
+      },
+      {
+        "label": "C",
+        "text": "ใช้พิกัดเดิมเสมอแม้สเปกสินค้าเปลี่ยน"
+      },
+      {
+        "label": "D",
+        "text": "เลือกพิกัดจากประเทศปลายทางก่อนเสมอ"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "การจำแนกสินค้าต้องพิจารณาจากสภาพและคุณสมบัติแท้จริงของสินค้า วัตถุประสงค์ และกฎตีความ รวมถึงบันทึกหรือคำอธิบายในพิกัดที่เกี่ยวข้อง",
+    "sourceTitle": "WCO — General Rules for the Interpretation of the HS",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "GEN-005",
+    "category": "customs_trade",
+    "topic": "การประเมินราคา",
+    "question": "หลักการประเมินราคาเพื่ออากรศุลกากรตาม WTO Agreement on Customs Valuation ใช้ฐานใดเป็นหลัก",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ราคาปลีกที่ขายในประเทศผู้นำเข้า"
+      },
+      {
+        "label": "B",
+        "text": "มูลค่ารายการซื้อขายหรือมูลค่าตามธุรกรรม"
+      },
+      {
+        "label": "C",
+        "text": "ราคาสูงสุดที่ผู้ส่งออกเคยเสนอให้ลูกค้าใด"
+      },
+      {
+        "label": "D",
+        "text": "อัตราแลกเปลี่ยนที่รัฐบาลกำหนดเฉพาะช่วงสิ้นปี"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ข้อตกลงว่าด้วยการประเมินราคาอากรของ WTO ใช้มูลค่าตามธุรกรรมเป็นหลัก โดยมูลค่าอาจปรับตามรายการที่ระบุในข้อตกลง",
+    "sourceTitle": "WTO — Customs Valuation",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "GEN-006",
+    "category": "customs_trade",
+    "topic": "แหล่งกำเนิดสินค้า",
+    "question": "แหล่งกำเนิดสินค้า (origin) มีความหมายสำคัญต่อการค้าระหว่างประเทศอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ระบุประเทศที่ออกใบอนุญาตส่งออกเท่านั้น"
+      },
+      {
+        "label": "B",
+        "text": "เป็นฐานพิจารณาสิทธิพิเศษและอากรตามกฎว่าด้วยแหล่งกำเนิด"
+      },
+      {
+        "label": "C",
+        "text": "ใช้บอกบริษัทที่ส่งสินค้าด้วยรถบรรทุกเท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "ใช้แทนพิกัดฮาร์โมไนซ์เสมอ"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "แหล่งกำเนิดสินค้าเป็นสถานะทางการค้าที่ระบุว่าผลิตภัณฑ์ได้แหล่งกำเนิดจากประเทศใด ซึ่งอาจส่งผลต่อสิทธิพิเศษและอากรตามกฎแหล่งกำเนิด",
+    "sourceTitle": "WTO — Rules of Origin",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/roi_e/roi_e.htm",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-007",
+    "category": "customs_trade",
+    "topic": "ใบรับรองถิ่นกำเนิด",
+    "question": "เอกสารใดช่วยสนับสนุนการขอสิทธิพิเศษจากข้อกำหนดแหล่งกำเนิดได้บ่อยที่สุด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ใบรับรองถิ่นกำเนิดสินค้า"
+      },
+      {
+        "label": "B",
+        "text": "ใบอนุญาตก่อสร้าง"
+      },
+      {
+        "label": "C",
+        "text": "ใบทะเบียนบ้าน"
+      },
+      {
+        "label": "D",
+        "text": "บัตรพนักงาน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ใบรับรองถิ่นกำเนิดสินค้าเป็นเอกสารหลักฐานที่อาจใช้สนับสนุนการขอสิทธิพิเศษทางการค้าตามข้อตกลงและกฎแหล่งกำเนิดที่เกี่ยวข้อง",
+    "sourceTitle": "กรมศุลกากร — การรับรองถิ่นกำเนิดสินค้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-008",
+    "category": "customs_trade",
+    "topic": "การตรวจปล่อยสินค้า",
+    "question": "การบริหารความเสี่ยงของศุลกากรมีเป้าหมายหลักข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ตรวจสินค้าทุกรายการทั้งขาเข้าและขาออกอย่างละเอียดเสมอ"
+      },
+      {
+        "label": "B",
+        "text": "แยกสินค้าและผู้ประกอบการที่มีความเสี่ยงเพื่อเลือกวิธีควบคุมที่เหมาะสม"
+      },
+      {
+        "label": "C",
+        "text": "ยกเลิกการสำแดงในทุกกรณี"
+      },
+      {
+        "label": "D",
+        "text": "กำหนดราคาขายปลีกให้ผู้ค้า"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "การบริหารความเสี่ยงช่วยศุลกากรเลือกจุดตรวจและระดับการควบคุมตามลักษณะสินค้า ผู้ค้า เส้นทาง หรือข้อมูลเสี่ยงแทนการตรวจทุกรายละเอียดเท่ากัน",
+    "sourceTitle": "WCO — Customs Risk Management",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/facilitation/activities-and-programmes/risk-management.aspx",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-009",
+    "category": "customs_trade",
+    "topic": "กรอบความปลอดภัยทางการค้า",
+    "question": "SAFE Framework ของ WCO มีแนวคิดพื้นฐานข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สร้างมาตรฐานร่วมเพื่ออำนวยความสะดวกและเพิ่มความปลอดภัยของห่วงโซ่อุปทาน"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกอากรศุลกากรทั่วโลก"
+      },
+      {
+        "label": "C",
+        "text": "กำหนดราคาประกันภัยสินค้า"
+      },
+      {
+        "label": "D",
+        "text": "บังคับให้ทุกประเทศใช้สกุลเงินเดียว"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "กรอบมาตรฐาน SAFE ของ WCO มุ่งเชื่อมมาตรฐานความปลอดภัยและการอำนวยความสะดวกในห่วงโซ่อุปทานข้ามพรมแดน",
+    "sourceTitle": "WCO — SAFE Framework of Standards",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-010",
+    "category": "customs_trade",
+    "topic": "ผู้ประกอบการระดับสูง",
+    "question": "Authorized Economic Operator หรือ AEO คือระบบที่มีวัตถุประสงค์หลักข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "รับรองผู้ประกอบการที่มีแนวปฏิบัติด้านความปลอดภัยและการปฏิบัติตามกฎที่เชื่อถือได้"
+      },
+      {
+        "label": "B",
+        "text": "รับรองผู้ส่งออกที่มีปริมาณการส่งออกมากที่สุดเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "เป็นใบอนุญาตให้ถือครองรถบรรทุก"
+      },
+      {
+        "label": "D",
+        "text": "เป็นทะเบียนเครื่องจักรสนามบิน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "AEO เป็นโครงการที่รับรองผู้ประกอบการที่ผ่านการประเมินด้านการปฏิบัติตามกฎหมาย การควบคุม และความปลอดภัยตามเกณฑ์ศุลกากร",
+    "sourceTitle": "WCO — Authorized Economic Operator",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/facilitation/activities-and-programmes/aeo-programme.aspx",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-011",
+    "category": "customs_trade",
+    "topic": "ข้อตกลงการค้า",
+    "question": "Free Trade Agreement หรือ FTA ส่งผลต่ออากรศุลกากรอย่างไรโดยทั่วไป",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เพิกถอนการควบคุมสินค้าจากศุลกากรทุกกรณี"
+      },
+      {
+        "label": "B",
+        "text": "อาจลดหรือยกเว้นอากรตามเงื่อนไขและกฎแหล่งกำเนิดในข้อตกลง"
+      },
+      {
+        "label": "C",
+        "text": "ทำให้พิกัด HS หายไป"
+      },
+      {
+        "label": "D",
+        "text": "กำหนดเพียงราคาสินค้าระหว่างประเทศ"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ข้อตกลงการค้าเสรีอาจให้สิทธิลดหรือยกเว้นอากรตามเงื่อนไขของข้อตกลง แต่สินค้าต้องเป็นไปตามกฎแหล่งกำเนิดและเอกสารที่กำหนด",
+    "sourceTitle": "WTO — Regional Trade Agreements",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/region_e/region_e.htm",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-012",
+    "category": "customs_trade",
+    "topic": "ใบแจ้งหนี้พาณิชย์",
+    "question": "ข้อมูลใดควรมีใน Commercial Invoice เพื่อรองรับพิธีการศุลกากร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ชื่อผู้ซื้อและผู้ขาย รายละเอียดสินค้า จำนวน ราคา และเงื่อนไขการค้า"
+      },
+      {
+        "label": "B",
+        "text": "ทะเบียนยานพาหนะของผู้ขับขี่เท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ประวัติส่วนตัวของพนักงานบัญชี"
+      },
+      {
+        "label": "D",
+        "text": "แผนผังเว็บไซต์ผู้ขาย"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ใบแจ้งหนี้พาณิชย์แสดงผู้ขาย ผู้ซื้อ รายละเอียดสินค้า ปริมาณ ราคา มูลค่า และเงื่อนไขการขายเพื่อใช้ประกอบพิธีการศุลกากร",
+    "sourceTitle": "กรมศุลกากร — เอกสารประกอบพิธีการ",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-013",
+    "category": "customs_trade",
+    "topic": "เอกสารการขนส่ง",
+    "question": "Bill of Lading (B/L) โดยลักษณะหลักใช้สำหรับการขนส่งแบบใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "การขนส่งทางเรือ"
+      },
+      {
+        "label": "B",
+        "text": "การขนส่งทางอากาศเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "การขนส่งทางท่อสินค้าเท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "การส่งด้วยอีเมล"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Bill of Lading เป็นเอกสารหลักของการขนส่งทางเรือ ทำหน้าที่หลักฐานการรับมอบสินค้า เอกสารขนส่ง และบางกรณีเป็นหลักฐานสิทธิเรียกร้องสินค้า",
+    "sourceTitle": "UN/CEFACT — Transport Documents",
+    "sourceUrl": "https://unece.org/trade/uncefact",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-014",
+    "category": "customs_trade",
+    "topic": "เอกสารการขนส่งทางอากาศ",
+    "question": "เอกสารหลักสำหรับการขนส่งทางอากาศที่ออกโดยสายการบินหรือตัวแทนเรียกว่าอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "Air Waybill (AWB)"
+      },
+      {
+        "label": "B",
+        "text": "Packing List"
+      },
+      {
+        "label": "C",
+        "text": "Certificate of Origin"
+      },
+      {
+        "label": "D",
+        "text": "Import Permit"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Air Waybill เป็นเอกสารขนส่งทางอากาศที่แสดงรายละเอียดผู้ส่ง ผู้รับ สินค้า เส้นทาง และเงื่อนไขการขนส่งกับผู้ให้บริการขนส่ง",
+    "sourceTitle": "IATA — Air Waybill",
+    "sourceUrl": "https://www.iata.org/en/publications/manuals/cargo-xml/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-015",
+    "category": "customs_trade",
+    "topic": "ใบรายการบรรจุ",
+    "question": "Packing List มีประโยชน์ต่อการตรวจสอบสินค้าและพิธีการอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "แสดงรายละเอียดจำนวนหีบห่อ น้ำหนัก และการจัดบรรจุสินค้า"
+      },
+      {
+        "label": "B",
+        "text": "แทนใบอนุญาตนำเข้าสินค้าทุกประเภท"
+      },
+      {
+        "label": "C",
+        "text": "แสดงประวัติผู้ผลิตเพียงอย่างเดียว"
+      },
+      {
+        "label": "D",
+        "text": "ใช้เป็นบัตรเงินฝากของธนาคาร"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Packing List แสดงชนิด จำนวน น้ำหนักและวิธีบรรจุสินค้าในแต่ละหีบห่อหรือแพ็กเกจ ทำให้การตรวจนับและพิสูจน์กับตู้หรือขนส่งตรงกัน",
+    "sourceTitle": "กรมศุลกากร — เอกสารประกอบพิธีการนำเข้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-016",
+    "category": "customs_trade",
+    "topic": "Incoterms",
+    "question": "หลักการ Incoterms มุ่งกำหนดสิ่งใดในข้อตกลงการซื้อขายระหว่างประเทศ",
+    "choices": [
+      {
+        "label": "A",
+        "text": "หน้าที่ของผู้ขายและผู้ซื้อเกี่ยวกับการส่งมอบ จัดขนส่ง และแบ่งความเสี่ยง"
+      },
+      {
+        "label": "B",
+        "text": "อัตรากำไรขั้นต่ำของผู้ขายทุกประเทศ"
+      },
+      {
+        "label": "C",
+        "text": "ค่าเงินและภาษีเงินได้ของบุคคลธรรมดา"
+      },
+      {
+        "label": "D",
+        "text": "ข้อกำหนดแรงงานภายในโรงงาน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Incoterms กำหนดหน้าที่ ค่าใช้จ่าย ความเสี่ยง และจุดส่งมอบระหว่างผู้ขายและผู้ซื้อในสัญญาขายสินค้าระหว่างประเทศ",
+    "sourceTitle": "ICC — Incoterms 2020",
+    "sourceUrl": "https://iccwbo.org/business-solutions/incoterms-rules/",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "GEN-017",
+    "category": "customs_trade",
+    "topic": "Incoterms FOB",
+    "question": "ภายใต้ FOB สูงสุดในทางปฏิบัติควรเข้าใจว่าใครรับผิดชอบการส่งมอบหลักภายในเงื่อนไข FOB",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ความเสี่ยงย้ายเมื่อสินค้าขึ้นเรือที่ท่าเรือต้นทางตามเงื่อนไขที่ระบุ"
+      },
+      {
+        "label": "B",
+        "text": "ผู้ซื้อรับผิดชอบทุกขั้นตอนตั้งแต่โรงงานผู้ขาย"
+      },
+      {
+        "label": "C",
+        "text": "ผู้ขายรับผิดชอบขนส่งถึงประตูผู้ซื้อเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "ผู้ให้เช่าเรือรับผิดชอบภาษีอากรทั้งหมด"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "FOB เป็นเงื่อนไขสำหรับการขนส่งทางน้ำ โดยจุดส่งมอบและการส่งต่อความเสี่ยงเกิดตามกฎของ Incoterms 2020 ที่ระบุไว้สำหรับการบรรทุกขึ้นเรือ",
+    "sourceTitle": "ICC — Incoterms 2020",
+    "sourceUrl": "https://iccwbo.org/business-solutions/incoterms-rules/",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "GEN-018",
+    "category": "customs_trade",
+    "topic": "Incoterms CIF",
+    "question": "ข้อใดอธิบายบทบาท CIF ในระดับความรู้ทั่วไปได้ถูกต้อง",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ผู้ขายจัดการขนส่งทางทะเลและประกันภัยถึงท่ารวม แต่จุดส่งมอบและความเสี่ยงเป็นไปตามกติกา Incoterms"
+      },
+      {
+        "label": "B",
+        "text": "ผู้ซื้อจัดหาประกันภัยและภาษีนำเข้าทุกรูปแบบก่อนผู้ขายส่งมอบ"
+      },
+      {
+        "label": "C",
+        "text": "ผู้ขายรับผิดชอบสิทธิในสินค้าจนกระทั่งลูกค้าขึ้นสินค้าลงรถในตลอดชีวิต"
+      },
+      {
+        "label": "D",
+        "text": "CIF ใช้เฉพาะขนส่งทางอากาศเท่านั้น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CIF หมายถึงผู้ขายจัดค่าเช่าเรือหรือขนส่งและประกันภัยตามเงื่อนไข Incoterms 2020 สำหรับการขนส่งทางทะเลไปยังท่าปลายทางที่ระบุ",
+    "sourceTitle": "ICC — Incoterms 2020",
+    "sourceUrl": "https://iccwbo.org/business-solutions/incoterms-rules/",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "GEN-019",
+    "category": "customs_trade",
+    "topic": "Incoterms DAP",
+    "question": "DAP (Delivered at Place) ในระดับทั่วไปหมายความว่าอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ผู้ขายจัดส่งมอบที่สถานที่ที่ระบุ โดยผู้ซื้อรับภาระขนส่งหลังจากจุดส่งมอบและพิธีการนำเข้า"
+      },
+      {
+        "label": "B",
+        "text": "ผู้ขายรับผิดชอบอากรนำเข้าเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ผู้ซื้อต้องส่งพนักงานไปขึ้นเรือสินค้าต้นทาง"
+      },
+      {
+        "label": "D",
+        "text": "ผู้ขายไม่รับภาระค่าขนส่งใด ๆ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "DAP หมายถึงผู้ขายส่งมอบสินค้า ณ สถานที่ปลายทางที่ระบุในสัญญา ผู้ซื้อรับผิดชอบพิธีการนำเข้าและภาระภาษีที่เกี่ยวข้องหลังจุดส่งมอบตามเงื่อนไขของสัญญา",
+    "sourceTitle": "ICC — Incoterms 2020",
+    "sourceUrl": "https://iccwbo.org/business-solutions/incoterms-rules/",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "GEN-020",
+    "category": "customs_trade",
+    "topic": "Logistics",
+    "question": "คำว่า logistics หรือโลจิสติกส์ครอบคลุมกิจกรรมใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "การวางแผน การจัดเก็บ การขนส่ง และการควบคุมการเคลื่อนย้ายสินค้า"
+      },
+      {
+        "label": "B",
+        "text": "เฉพาะการขายสินค้าในร้านค้า"
+      },
+      {
+        "label": "C",
+        "text": "เฉพาะการทำบัญชีของบริษัท"
+      },
+      {
+        "label": "D",
+        "text": "เฉพาะการฝึกอบรมพนักงานส่วนบุคคล"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "โลจิสติกส์ครอบคลุมการวางแผน การจัดเก็บ การขนส่ง การประสานงาน และการควบคุมการเคลื่อนย้ายสินค้าและข้อมูลจากต้นทางถึงปลายทาง",
+    "sourceTitle": "สื่อการศึกษาเดิม—สรุปแนวคิดโลจิสติกส์พื้นฐาน",
+    "sourceUrl": "https://unece.org/trade/uncefact",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-021",
+    "category": "customs_trade",
+    "topic": "Supply Chain",
+    "question": "ห่วงโซ่อุปทาน (Supply Chain) หมายถึงข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เครือข่ายที่เชื่อมผู้จัดหา ผู้ผลิต ผู้ขนส่ง ผู้จัดจำหน่าย และผู้บริโภค"
+      },
+      {
+        "label": "B",
+        "text": "ลูกห่วงโซ่โลหะสำหรับยึดตู้สินค้า"
+      },
+      {
+        "label": "C",
+        "text": "รายชื่อพนักงานในคลังสินค้า"
+      },
+      {
+        "label": "D",
+        "text": "สินค้าเพียงชุดหนึ่งในคลัง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ห่วงโซ่อุปทานเชื่อมผู้จัดหา วัตถุดิบ ผู้ผลิต ผู้ขนส่ง ผู้จัดจำหน่าย ผู้ค้าปลีก และผู้บริโภคในกระบวนการผลิตและส่งมอบสินค้า",
+    "sourceTitle": "UNESCAP — Supply Chain Management",
+    "sourceUrl": "https://www.unescap.org/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-022",
+    "category": "customs_trade",
+    "topic": "รูปแบบการขนส่ง",
+    "question": "ข้อใดอธิบาย Multimodal Transport ได้ถูกต้อง",
+    "choices": [
+      {
+        "label": "A",
+        "text": "การขนส่งต่อเนื่องโดยใช้รูปแบบการขนส่งตั้งแต่สองรูปแบบภายใต้ระบบเอกสารหรือผู้รับผิดชอบที่สอดคล้องกัน"
+      },
+      {
+        "label": "B",
+        "text": "การขนส่งด้วยรถชนิดเดียวตลอดเส้นทางเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "การเก็บสินค้าบนชั้นวางเท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "การชำระเงินด้วยสกุลเงินหลายสกุล"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การขนส่งแบบ Multimodal ใช้โหมดขนส่งตั้งแต่สองประเภทหรือมากกว่าในเที่ยวขนส่งเดียวและอาจอยู่ภายใต้ผู้รับผิดชอบหรือเอกสารร่วม",
+    "sourceTitle": "UNCTAD — Multimodal Transport",
+    "sourceUrl": "https://unctad.org/topic/transport-and-trade-logistics",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-023",
+    "category": "customs_trade",
+    "topic": "Intermodal",
+    "question": "องค์ประกอบสำคัญของระบบ Intermodal คือข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ย้ายสินค้าหรือหน่วยบรรทุกระหว่างโหมดขนส่งโดยไม่ต้องเปิดหรือยกสินค้าเป็นรายชิ้น"
+      },
+      {
+        "label": "B",
+        "text": "บรรจุสินค้าใหม่ทุกครั้งที่เปลี่ยนรถ"
+      },
+      {
+        "label": "C",
+        "text": "ส่งสินค้าเฉพาะทางอากาศ"
+      },
+      {
+        "label": "D",
+        "text": "ลดจำนวนเอกสารศุลกากรสำหรับทุกกรณี"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Intermodal เน้นการถ่ายเทหน่วยบรรทุกมาตรฐาน เช่น ตู้สินค้า ระหว่างเรือ รถไฟ และรถบรรทุก โดยไม่ต้องแกะหรือบรรจุสินค้าเป็นรายชิ้นทุกครั้ง",
+    "sourceTitle": "UNESCAP — Transport and Logistics",
+    "sourceUrl": "https://www.unescap.org/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-024",
+    "category": "customs_trade",
+    "topic": "ตู้สินค้า",
+    "question": "ประโยชน์หลักของตู้สินค้าแบบบรรจุมาตรฐานคือข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "อำนวยการขนย้ายและเก็บวางสินค้าได้ต่อเนื่องระหว่างรูปแบบขนส่ง"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกความจำเป็นในการสวมฉลากสินค้า"
+      },
+      {
+        "label": "C",
+        "text": "ใช้แทนใบขนสินค้าทุกกรณี"
+      },
+      {
+        "label": "D",
+        "text": "กำหนดอัตราแลกเปลี่ยน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ตู้สินค้าช่วยให้สินค้าถูกปิดผนึกและเคลื่อนย้ายผ่านโหมดขนส่งหลายรูปแบบได้ต่อเนื่อง ช่วยลดการจัดการชิ้นสินค้าระหว่างเปลี่ยนรูปแบบขนส่ง",
+    "sourceTitle": "UNESCAP — Containerization and Transport",
+    "sourceUrl": "https://www.unescap.org/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-025",
+    "category": "customs_trade",
+    "topic": "คลังสินค้า",
+    "question": "คลังสินค้าตามความหมายทั่วไปมีหน้าที่หลักข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เก็บรักษา จัดหมวดหมู่ และจ่ายสินค้าตามคำสั่งคลังและสถานะสินค้า"
+      },
+      {
+        "label": "B",
+        "text": "ออกใบกำกับภาษีสำหรับทุกผู้นำเข้า"
+      },
+      {
+        "label": "C",
+        "text": "จำแนกพิกัด HS ของศุลกากรแทนเจ้าหน้าที่"
+      },
+      {
+        "label": "D",
+        "text": "ผลิตเอกสารทางการเงินแทนธนาคาร"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "คลังสินค้ารับ เก็บ จัดเก็บ รวมสินค้าออก และควบคุมสถานะของสินค้า เพื่อรองรับการเบิกจ่ายและการจัดส่งตามคำสั่งงาน",
+    "sourceTitle": "สื่อฝึกหัดเชิงการศึกษาเดิม—แนวคิดคลังสินค้า",
+    "sourceUrl": "https://unece.org/trade/uncefact",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-026",
+    "category": "customs_trade",
+    "topic": "การจัดการสินค้าคงคลัง",
+    "question": "หลักการ FIFO ในคลังสินค้าหมายถึงข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สินค้าที่เข้าคลังก่อนจะถูกจ่ายออกก่อน โดยนอกเหนือจากข้อกำหนดพิเศษ"
+      },
+      {
+        "label": "B",
+        "text": "สินค้าที่หนักที่สุดจ่ายออกก่อนเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "สินค้าทุกชิ้นจ่ายออกตามเลขลำดับผู้ผลิต"
+      },
+      {
+        "label": "D",
+        "text": "สินค้าที่ซื้อแพงที่สุดจ่ายออกก่อนเสมอ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "FIFO ใช้หลักสินค้าที่รับเข้าคลังก่อนจะถูกจ่ายออกก่อน เว้นแต่สภาพสินค้า สัญญา หรือกฎการจัดเก็บกำหนดหลักอื่น",
+    "sourceTitle": "สื่อฝึกหัดเชิงการศึกษาเดิม—การจัดการสินค้าคงคลัง",
+    "sourceUrl": "https://unece.org/trade/uncefact",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-027",
+    "category": "customs_trade",
+    "topic": "Container Freight Station",
+    "question": "สถานีบรรจุและแยกตู้สินค้า (CFS) มีหน้าที่หลักใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "รองรับการบรรจุ แยกและตรวจสอบหีบห่อสำหรับตู้สินค้า"
+      },
+      {
+        "label": "B",
+        "text": "ออกหนังสือเดินทางให้บุคคล"
+      },
+      {
+        "label": "C",
+        "text": "รับฝากเงินเพื่อภาษีสินค้า"
+      },
+      {
+        "label": "D",
+        "text": "เป็นสนามบินขนส่งสินค้า"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "CFS เป็นสถานีสำหรับบรรจุสินค้าเข้าตู้ แตกตู้สินค้า และจัดเตรียมหีบห่อหรือตู้สำหรับบริการขนส่งรวมและขนส่งต่อเนื่อง",
+    "sourceTitle": "UNESCAP — Freight Terminals",
+    "sourceUrl": "https://www.unescap.org/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-028",
+    "category": "customs_trade",
+    "topic": "การควบคุมด้วยบาร์โค้ด",
+    "question": "ประโยชน์ของบาร์โค้ดหรือรหัสมาตรฐานในการควบคุมสินค้าคืออะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ช่วยระบุและติดตามสินค้า ลดข้อผิดพลาดจากการบันทึกด้วยมือ"
+      },
+      {
+        "label": "B",
+        "text": "แทนพิกัดศุลกากรทุกประเภท"
+      },
+      {
+        "label": "C",
+        "text": "กำหนดอากรให้สินค้าโดยอัตโนมัติ"
+      },
+      {
+        "label": "D",
+        "text": "คุมอุณหภูมิของตู้สินค้าได้"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "บาร์โค้ดหรือรหัสมาตรฐานเชื่อมรหัสสินค้าเข้ากับฐานข้อมูล เพื่อระบุ สแกน และติดตามการรับ เก็บ เคลื่อนย้าย และจ่ายสินค้าได้แม่นยำ",
+    "sourceTitle": "GS1 — Supply Chain and Traceability",
+    "sourceUrl": "https://www.gs1.org/standards",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-029",
+    "category": "customs_trade",
+    "topic": "ความปลอดภัยสินค้า",
+    "question": "ข้อใดเป็นแนวปฏิบัติพื้นฐานด้านความปลอดภัยในห่วงโซ่อุปทาน",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ควบคุมการเข้าถึงสินค้า ตรวจสอบตัวตนผู้เกี่ยวข้อง และรักษาบันทึกการเคลื่อนย้าย"
+      },
+      {
+        "label": "B",
+        "text": "เปิดบรรจุภัณฑ์ทั้งหมดระหว่างขนส่ง"
+      },
+      {
+        "label": "C",
+        "text": "ไม่มีการบันทึกผู้รับมอบสินค้า"
+      },
+      {
+        "label": "D",
+        "text": "ใช้เอกสารเดียวกันสำหรับทุกตู้โดยไม่เช็กเลขตู้"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ความปลอดภัยห่วงโซ่อุปทานพื้นฐานได้แก่การควบคุมการเข้าถึง รู้จักและตรวจสอบผู้เกี่ยวข้อง บันทึกการเคลื่อนย้าย และผนึกรักษาความสมบูรณ์ของสินค้า",
+    "sourceTitle": "WCO — SAFE Framework",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/facilitation/instrument-and-tools/frameworks-of-standards/safe_package.aspx",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-030",
+    "category": "customs_trade",
+    "topic": "การควบคุมสินค้า",
+    "question": "เอกสาร Prohibited and Restricted Goods ใช้เพื่อบ่งชี้สิ่งใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สินค้าประเภทที่ห้ามหรือสินค้าที่ต้องได้รับอนุญาตหรือปฏิบัติตามเงื่อนไขพิเศษ"
+      },
+      {
+        "label": "B",
+        "text": "รายการสินค้าที่ไม่มีในพิกัดฮาร์โมไนซ์เสมอ"
+      },
+      {
+        "label": "C",
+        "text": "สินค้าที่ขายได้เฉพาะในตลาดค้าปลีก"
+      },
+      {
+        "label": "D",
+        "text": "บรรจุภัณฑ์สำหรับสินค้าแห้งเท่านั้น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สินค้าประเภทห้ามหรือสินค้าจำกัดอาจต้องได้รับอนุญาต ตรวจรับรอง หรือปฏิบัติตามเงื่อนไขของหน่วยงานเฉพาะก่อนนำเข้า นำออก หรือครอบครอง",
+    "sourceTitle": "กรมศุลกากร — หน่วยงานและมาตรการควบคุมสินค้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-031",
+    "category": "customs_trade",
+    "topic": "การประกันภัยการขนส่ง",
+    "question": "ประกันภัยสินค้าขนส่งมีหน้าที่หลักข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ชดเชยความสูญเสียหรือเสียหายตามเงื่อนไขกรมธรรม์และความคุ้มครอง"
+      },
+      {
+        "label": "B",
+        "text": "รับรองพิกัดศุลกากรของทุกสินค้า"
+      },
+      {
+        "label": "C",
+        "text": "ชำระอากรแทนผู้รับสินค้าเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "แทนเอกสารใบขนสินค้า"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ประกันภัยขนส่งให้การชดเชยความสูญเสียหรือเสียหายตามขอบเขตและเงื่อนไขกรมธรรม์ แต่ไม่ทำหน้าที่แทนใบขนสินค้า เอกสารขนส่ง หรือพิธีการศุลกากร",
+    "sourceTitle": "สื่อฝึกหัดเชิงการศึกษาเดิม—ความเสี่ยงการขนส่ง",
+    "sourceUrl": "https://iccwbo.org/business-solutions/incoterms-rules/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-032",
+    "category": "customs_trade",
+    "topic": "ระบบดิจิทัล",
+    "question": "ข้อดีหลักของการแลกเปลี่ยนข้อมูลอิเล็กทรอนิกส์ระหว่างศุลกากรและผู้ประกอบการคือข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ลดการใช้เอกสารกระดาษ เพิ่มความรวดเร็วและช่วยตรวจสอบข้อมูลได้ต่อเนื่อง"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกความจำเป็นในการยืนยันตัวตนทั้งหมด"
+      },
+      {
+        "label": "C",
+        "text": "ทำให้ผู้ค้าไม่ต้องปฏิบัติตามกฎหมาย"
+      },
+      {
+        "label": "D",
+        "text": "แทนทุกการตรวจปล่อยสินค้าเสมอ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การแลกเปลี่ยนข้อมูลอิเล็กทรอนิกส์ช่วยส่งรายการใบขนเอกสารและสถานะสินค้าในรูปแบบมาตรฐาน ลดการกรอกซ้ำ และยืนยันข้อมูลได้เร็วขึ้น",
+    "sourceTitle": "WCO — Cross-Border E-Commerce",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/facilitation/activities-and-programmes/ecommerce.aspx",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-033",
+    "category": "customs_trade",
+    "topic": "ข้อมูลหลักก่อนส่งออก",
+    "question": "เหตุใดผู้ส่งออกควรยืนยันชื่อผู้รับปลายทาง เลขพิกัด และรายละเอียดการบรรจุก่อนยื่นใบขนสินค้า",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เพื่อลดความผิดพลาด การคืนเอกสาร หรือความล่าช้าในการผ่านพิธีการ"
+      },
+      {
+        "label": "B",
+        "text": "เพื่อกำหนดราคาหน้าร้านของประเทศปลายทาง"
+      },
+      {
+        "label": "C",
+        "text": "เพื่อยกเลิกการตรวจใบอนุญาตของหน่วยงานควบคุม"
+      },
+      {
+        "label": "D",
+        "text": "เพื่อเพิ่มอัตราอากรให้สูงกว่าเดิม"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ข้อมูลผู้ส่ง ผู้รับ เลขพิกัด รายละเอียดบรรจุภัณฑ์ และเงื่อนไขการขนส่งที่ถูกต้องช่วยลดข้อขัดแย้งระหว่างเอกสารและการตรวจสอบ ทำให้พิธีการดำเนินต่อได้รวดเร็ว",
+    "sourceTitle": "กรมศุลกากร — พิธีการนำเข้าและส่งออก",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-034",
+    "category": "customs_trade",
+    "topic": "การบังคับใช้กฎหมาย",
+    "question": "ศุลกากรใช้มาตรการบังคับใช้กฎหมายเพื่อวัตถุประสงค์ใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ป้องกันการหลีกเลี่ยงกฎหมาย การนำเข้าหรือส่งออกสินค้าผิดกฎหมาย และคุ้มครองกำไรทางสังคม"
+      },
+      {
+        "label": "B",
+        "text": "กำหนดวัตถุประสงค์ของผู้ลงทุนรายบุคคล"
+      },
+      {
+        "label": "C",
+        "text": "ชี้ขาดราคาขายปลีก"
+      },
+      {
+        "label": "D",
+        "text": "ออกตราสารผลประโยชน์แก่พนักงาน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การบังคับใช้กฎหมายศุลกากรมีเป้าหมายป้องกันการหลีกเลี่ยงมาตรการกฎหมายและสินค้าผิดกฎหมาย รวมถึงคุ้มครองความปลอดภัย การปฏิบัติตาม และรายได้รัฐ",
+    "sourceTitle": "WCO — Customs Enforcement",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/enforcement-and-compliance.aspx",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "GEN-035",
+    "category": "customs_trade",
+    "topic": "อำนวยความสะดวกทางการค้า",
+    "question": "Trade Facilitation Agreement ของ WTO มีเป้าหมายหลักข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ปรับกระบวนการผ่านแดนให้มีความโปร่งใส คาดการณ์ได้ เร็ว และมีต้นทุนต่ำ"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกอากรศุลกากรทั้งหมดโดยอัตโนมัติ"
+      },
+      {
+        "label": "C",
+        "text": "กำหนดราคาโรงงานในทุกประเทศสมาชิก"
+      },
+      {
+        "label": "D",
+        "text": "ควบคุมสกุลเงินเพื่อการชำระเงินต่างประเทศ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Trade Facilitation Agreement ของ WTO มุ่งเพิ่มความรวดเร็ว คาดการณ์ได้ และโปร่งใสของพิธีการนำเข้าและส่งออก รวมถึงลดขั้นตอนและต้นทุนที่ไม่จำเป็น",
+    "sourceTitle": "WTO — Trade Facilitation",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/tradfa_e/tradfa_e.htm",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "MATH-001",
+    "category": "math",
+    "topic": "อัตราส่วน",
+    "question": "ถ้าตู้สินค้าตู้หนึ่งบรรจุกล่องขนาดเท่ากัน 240 กล่อง และส่งออกทางพอร์ต A 35% ของจำนวนทั้งหมด จะส่งออกทางพอร์ต A กี่กล่อง",
+    "choices": [
+      {
+        "label": "A",
+        "text": "84 กล่อง"
+      },
+      {
+        "label": "B",
+        "text": "72 กล่อง"
+      },
+      {
+        "label": "C",
+        "text": "96 กล่อง"
+      },
+      {
+        "label": "D",
+        "text": "120 กล่อง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ขั้นตอน: 240 × 35/100 = 240 × 0.35 = 84 กล่อง จึงตอบ 84 กล่อง (ข้อ A)",
+    "sourceTitle": "ข้อคณิตศาสตร์ฝึกหัดเชิงการศึกษาเดิม—จัดทำใหม่ ไม่ใช่ข้อสอบจริง",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "MATH-002",
+    "category": "math",
+    "topic": "เศษส่วนและปริมาณคงเหลือ",
+    "question": "คลังสินค้าได้รับกล่อง 1,800 กล่อง เก็บเข้าชั้น A จำนวน 1/3 และชั้น B อีก 1/4 ของทั้งหมด เหลือสินค่าสำหรับชั้น C จำนวนเท่าใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "600 กล่อง"
+      },
+      {
+        "label": "B",
+        "text": "750 กล่อง"
+      },
+      {
+        "label": "C",
+        "text": "780 กล่อง"
+      },
+      {
+        "label": "D",
+        "text": "900 กล่อง"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ขั้นตอน: ชั้น A = 1,800 × 1/3 = 600 กล่อง และชั้น B = 1,800 × 1/4 = 450 กล่อง คงเหลือ = 1,800 − 600 − 450 = 750 กล่อง (ข้อ B)",
+    "sourceTitle": "ข้อคณิตศาสตร์ฝึกหัดเชิงการศึกษาเดิม—จัดทำใหม่ ไม่ใช่ข้อสอบจริง",
+    "sourceUrl": "https://unece.org/trade/uncefact",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "MATH-003",
+    "category": "math",
+    "topic": "อัตราและเวลา",
+    "question": "รถขนส่งเดินทางระยะ 330 กิโลเมตรด้วยความเร็วเฉลี่ย 55 กิโลเมตรต่อชั่วโมง จะใช้เวลาเดินทางกี่ชั่วโมง",
+    "choices": [
+      {
+        "label": "A",
+        "text": "5 ชั่วโมง"
+      },
+      {
+        "label": "B",
+        "text": "6 ชั่วโมง"
+      },
+      {
+        "label": "C",
+        "text": "6.5 ชั่วโมง"
+      },
+      {
+        "label": "D",
+        "text": "7 ชั่วโมง"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ขั้นตอน: เวลา = ระยะทาง ÷ ความเร็ว = 330 ÷ 55 = 6 ชั่วโมง จึงตอบ 6 ชั่วโมง (ข้อ B)",
+    "sourceTitle": "ข้อคณิตศาสตร์ฝึกหัดเชิงการศึกษาเดิม—จัดทำใหม่ ไม่ใช่ข้อสอบจริง",
+    "sourceUrl": "https://www.unescap.org/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "MATH-004",
+    "category": "math",
+    "topic": "ค่าเฉลี่ย",
+    "question": "พัสดุส่งผ่านจุดตรวจได้ 5 วัน มีปริมาณตรวจเฉลี่ยต่อวัน 80 รายการ วันต่อไปมี 120 รายการ ค่าเฉลี่ยปริมาณตรวจต่อวันสำหรับ 6 วันคือเท่าใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "86.67 รายการ"
+      },
+      {
+        "label": "B",
+        "text": "88 รายการ"
+      },
+      {
+        "label": "C",
+        "text": "90 รายการ"
+      },
+      {
+        "label": "D",
+        "text": "100 รายการ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ขั้นตอน: ปริมาณรวม 5 วันแรก = 80 × 5 = 400 รายการ จึงรวม 6 วัน = 400 + 120 = 520 รายการ ค่าเฉลี่ย = 520 ÷ 6 = 86.67 รายการ (ข้อ A)",
+    "sourceTitle": "ข้อคณิตศาสตร์ฝึกหัดเชิงการศึกษาเดิม—จัดทำใหม่ ไม่ใช่ข้อสอบจริง",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/facilitation/activities-and-programmes/risk-management.aspx",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "MATH-005",
+    "category": "math",
+    "topic": "เปอร์เซ็นต์คงเหลือ",
+    "question": "ลังสินค้า 2,500 ชิ้น พบความเสียหาย 8% จึงเหลือสินค้าสำหรับส่งมอบจำนวนเท่าใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "2,000 ชิ้น"
+      },
+      {
+        "label": "B",
+        "text": "2,200 ชิ้น"
+      },
+      {
+        "label": "C",
+        "text": "2,300 ชิ้น"
+      },
+      {
+        "label": "D",
+        "text": "2,400 ชิ้น"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ขั้นตอน: ความเสียหาย = 2,500 × 8/100 = 200 ชิ้น จึงเหลือ = 2,500 − 200 = 2,300 ชิ้น (ข้อ C)",
+    "sourceTitle": "ข้อคณิตศาสตร์ฝึกหัดเชิงการศึกษาเดิม—จัดทำใหม่ ไม่ใช่ข้อสอบจริง",
+    "sourceUrl": "https://unece.org/trade/uncefact",
+    "sourceCheckedAt": null
+  }
+]

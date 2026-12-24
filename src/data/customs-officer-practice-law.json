@@ -1,0 +1,2322 @@
+[
+  {
+    "id": "LAW-001",
+    "category": "law",
+    "topic": "กรอบกฎหมายศุลกากร",
+    "question": "การนำเข้าและส่งออกสินค้าจัดอยู่ภายใต้กรอบกฎหมายใดเป็นหลัก",
+    "choices": [
+      {
+        "label": "A",
+        "text": "กฎหมายศุลกากรไทยและกฎหมายที่เกี่ยวข้อง"
+      },
+      {
+        "label": "B",
+        "text": "กฎหมายแรงงานเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "กฎหมายครอบครัวเท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "กฎหมายการเมืองเท่านั้น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "กรอบหลักเกี่ยวกับพิธีการ นำเข้า ส่งออก อำนาจ และความรับผิดอยู่ในกฎหมายศุลกากรไทยและกฎหมายอื่นที่เกี่ยวข้อง รายละเอียดต้องตรวจจากกฎหมายที่มีผลบังคับในวันที่ทำพิธีการ แหล่งอ้างอิงและข้อเท็จจริงยังไม่ผ่านการตรวจยืนยันในงานนี้",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560 และกฎหมายที่เกี่ยวข้อง",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-002",
+    "category": "law",
+    "topic": "พระราชบัญญัติศุลกากร",
+    "question": "พระราชบัญญัติศุลกากร พ.ศ. 2560 เป็นกฎหมายหลักในด้านใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "พิธีการและการควบคุมศุลกากรของประเทศไทย"
+      },
+      {
+        "label": "B",
+        "text": "กฎหมายการศึกษา"
+      },
+      {
+        "label": "C",
+        "text": "กฎหมายอากาศยานเฉพาะ"
+      },
+      {
+        "label": "D",
+        "text": "กฎหมายธนาคารกลาง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "กฎหมายฉบับนี้จัดกรอบอำนาจ หน้าที่ กระบวนการ และมาตรการด้านศุลกากรของไทย รายละเอียดต้องตรวจฉบับที่มีผลบังคับ แหล่งอ้างอิงบางส่วนยังไม่ผ่านการตรวจยืนยันในงานนี้",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-003",
+    "category": "law",
+    "topic": "เขตศุลกากร",
+    "question": "เขตศุลกากรมีผลต่อกระบวนการใดเป็นสำคัญ",
+    "choices": [
+      {
+        "label": "A",
+        "text": "การควบคุมการนำเข้า ส่งออก และสถานะของในพื้นที่ที่กฎหมายกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "การแบ่งเขตเลือกตั้ง"
+      },
+      {
+        "label": "C",
+        "text": "การจดทะเบียนยานพาหนะ"
+      },
+      {
+        "label": "D",
+        "text": "การออกหนังสือเดินทาง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "เขตศุลกากรเป็นพื้นที่และขอบอำนาจเพื่อกำกับของตามกฎหมาย ต้องตรวจขอบเขตจริงและสถานะของตามกฎหมายปัจจุบัน แหล่งอ้างอิงยังไม่ผ่านการตรวจยืนยันเต็มฉบับ",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-004",
+    "category": "law",
+    "topic": "การนำเข้า",
+    "question": "ก่อนนำของเข้าราชอาณาจักร ผู้ทำรายการควรตรวจข้อมูลใดเป็นอันดับแรก",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เอกสารทรัพย์สินส่วนตัว"
+      },
+      {
+        "label": "B",
+        "text": "ประวัติผู้ซื้อรายย่อย"
+      },
+      {
+        "label": "C",
+        "text": "พิกัด มูลค่า แหล่งกำเนิด เอกสารควบคุม และผู้มีหน้าที่ยื่นรายการ"
+      },
+      {
+        "label": "D",
+        "text": "ชื่อสินค้าที่ผู้ขายตั้งเอง"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "ข้อมูลพิกัด มูลค่า แหล่งกำเนิดและเอกสารควบคุมมีผลต่อพิธีการและภาระศุลกากร รายละเอียดต้องตรวจกฎหมายและประกาศที่มีผลบังคับ แหล่งอ้างอิงยังไม่ผ่านการตรวจยืนยันในงานนี้",
+    "sourceTitle": "กรมศุลกากร: หลักการพิธีการนำเข้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-005",
+    "category": "law",
+    "topic": "การส่งออก",
+    "question": "ข้อใดเป็นสาระสำคัญในการยื่นพิธีการส่งออก",
+    "choices": [
+      {
+        "label": "A",
+        "text": "อธิบายราคาตลาดภายในโดยไม่เก็บหลักฐาน"
+      },
+      {
+        "label": "B",
+        "text": "ระบุรายละเอียดของ พิกัด มูลค่าที่เกี่ยวข้อง แหล่งกำเนิดและเอกสารควบคุม"
+      },
+      {
+        "label": "C",
+        "text": "จดทะเบียนสมรสผู้รับสินค้า"
+      },
+      {
+        "label": "D",
+        "text": "ขออนุญาตก่อสร้าง"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "พิธีการส่งออกต้องเชื่อมรายละเอียดสินค้าและเอกสารควบคุมตามกฎหมาย เกณฑ์เอกสารต้องตรวจฉบับปัจจุบัน แหล่งอ้างอิงยังไม่ผ่านการตรวจยืนยันในงานนี้",
+    "sourceTitle": "กรมศุลกากร: หลักการพิธีการส่งออก",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-006",
+    "category": "law",
+    "topic": "คลังสินค้าทัณฑ์บน",
+    "question": "การเก็บของในคลังสินค้าทัณฑ์บนมีวัตถุประสงค์หลักอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ยกเลิกความรับผิดของเจ้าของสินค้า"
+      },
+      {
+        "label": "B",
+        "text": "คงของภายใต้สถานะและเงื่อนไขศุลกากรจนเลือกหรือปฏิบัติพิธีการต่อไป"
+      },
+      {
+        "label": "C",
+        "text": "โอนของเป็นทรัพย์สินของรัฐทันที"
+      },
+      {
+        "label": "D",
+        "text": "เปลี่ยนอัตราอากรโดยอำเภอใจ"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "ทัณฑ์บนเป็นระบบคงสถานะของภายใต้เงื่อนไขศุลกากร ไม่ใช่การยกเลิกอำนาจตรวจสอบ รายละเอียดต้องตรวจกฎหมายและประกาศที่มีผลบังคับ",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-007",
+    "category": "law",
+    "topic": "ดุลพินิจ",
+    "question": "เจ้าหน้าที่ศุลกากรควรใช้ดุลพินิจภายใต้หลักใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "มีอำนาจตามกฎหมาย ใช้ข้อเท็จจริง เหตุผล และหลักความเป็นธรรม"
+      },
+      {
+        "label": "B",
+        "text": "ทำตามความชอบส่วนตัวเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ไม่ต้องอธิบายเหตุผล"
+      },
+      {
+        "label": "D",
+        "text": "ให้ความสำคัญกับแรงกดดันคู่ค้า"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ดุลพินิจต้องมีอำนาจตามกฎหมาย มั่นใจข้อเท็จจริงและระบเหตุผลอย่างชัดเจน รายละเอียดในกรณีแต่ละชนิดควรตรวจกฎหมายปัจจุบัน แหล่งอ้างอิงยังไม่ผ่านการตรวจยืนยัน",
+    "sourceTitle": "หลักกฎหมายปกครองและพระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-008",
+    "category": "law",
+    "topic": "อำนาจทางปกครอง",
+    "question": "ข้อใดเป็นองค์ประกอบสำคัญที่ทำให้คำสั่งทางศุลกากรมาตรฐาน",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ระบุข้อสั่งเพียงลายมือชื่อ"
+      },
+      {
+        "label": "B",
+        "text": "อิงชื่อผู้ประกอบการเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "แสดงอำนาจตามกฎหมาย ข้อเท็จจริง และเหตุผลเชื่อมโยงอย่างชัดเจน"
+      },
+      {
+        "label": "D",
+        "text": "คำนวณโดยสุ่ม"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "คำสั่งควรมีฐานอำนาจ ข้อเท็จจริงและเหตุผลทางกฎหมายที่ตรวจสอบได้ รายละเอียดในแต่ละกรณีต้องตรวจกฎหมายปัจจุบัน แหล่งอ้างอิงยังไม่ผ่านการตรวจยืนยัน",
+    "sourceTitle": "หลักกฎหมายปกครองและพระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-009",
+    "category": "law",
+    "topic": "GIR 1",
+    "question": "เมื่อเริ่มจำแนกสินค้า Rule of Interpretation 1 ให้อ่านและอ้างส่วนใดก่อน",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ชื่อหมวด ตอน ประเภทย่อย และหมายเหตุประกอบที่เกี่ยวข้อง"
+      },
+      {
+        "label": "B",
+        "text": "ราคาขายของผู้ซื้อ"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อเจ้าหน้าที่ตรวจ"
+      },
+      {
+        "label": "D",
+        "text": "สีบรรจุภัณฑ์"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "GIR 1 เน้นข้อความพิกัดของตอนและหมวด พร้อมหมายเหตุประกอบ แหล่งอ้างอิง WCO และข้อความที่เกี่ยวข้องตรวจหน้าในงานนี้เมื่อ 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-010",
+    "category": "law",
+    "topic": "ลำดับการตีความ",
+    "question": "เหตุใดต้องใช้กฎตีความพิกัดเป็นลำดับตั้งแต่กฎต้นไปกฎถัดไป",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เพื่อลดอากรให้ต่ำสุดเสมอ"
+      },
+      {
+        "label": "B",
+        "text": "เพื่อหลีกเลี่ยงข้อเท็จจริง"
+      },
+      {
+        "label": "C",
+        "text": "เพื่อเลือกตามชื่อผู้ขาย"
+      },
+      {
+        "label": "D",
+        "text": "เพื่อให้เลือกประเภทได้เป็นระบบและสอดคล้องกับโครงสร้างพิกัด"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "ลำดับ GIR ช่วยให้การจำแนกเริ่มจากข้อความพิกัดแล้วต่อเนื่องตามกรณีที่ไม่ชัดเจน รายละเอียดดูแหล่ง WCO ที่ตรวจหน้าในงานนี้",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-011",
+    "category": "law",
+    "topic": "GIR 2(a)",
+    "question": "ของที่ยังไม่สมบูรณ์แต่ยังมีคุณลักษณะสำคัญของของสำเร็จรูปควรพิจารณาอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ถือว่าไม่มีพิกัดเสมอ"
+      },
+      {
+        "label": "B",
+        "text": "พิจารณาตาม GIR 2(a) สำหรับของไม่สมบูรณ์หรือแยกชิ้น"
+      },
+      {
+        "label": "C",
+        "text": "จำแนกตามน้ำหนักกล่อง"
+      },
+      {
+        "label": "D",
+        "text": "จำแนกตามราคาโฆษณา"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "GIR 2(a) ครอบคลุมของไม่สมบูรณ์หรือแยกชิ้นที่ยังมีคุณลักษณะสำคัญของของสำเร็จรูปต้องอ่านเงื่อนไขเฉพาะพิกัด แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-012",
+    "category": "law",
+    "topic": "GIR 2(a) ชิ้นประกอบ",
+    "question": "ชิ้นอุปกรณ์แยกจำหน่ายพร้อมกันกับของหลักควรแยกพิจารณาตามกรอบใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "พิจารณาความเป็นชิ้นส่วนและคุณสมบัติที่บ่งชี้ของยังไม่สมบูรณ์ตาม GIR 2(a)"
+      },
+      {
+        "label": "B",
+        "text": "รวมทั้งหมดตามน้ำหนักสุทธิ"
+      },
+      {
+        "label": "C",
+        "text": "จำแนกตามผู้จัดจำหน่าย"
+      },
+      {
+        "label": "D",
+        "text": "เลือกพิกัดโดยสุ่ม"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การแยกชิ้นต้องวิเคราะห์ว่ารวมกันแล้วมีคุณลักษณะสำคัญและเงื่อนไขประเภทธรรมดาเป็นอย่างไร แหล่ง WCO ตรวจหน้าในงานนี้",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-013",
+    "category": "law",
+    "topic": "GIR 2(b)",
+    "question": "สินค้าที่ประกอบด้วยวัตถุหลายชนิดต้องวิเคราะห์โดยเริ่มจากข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "GIR 2(b) รวมกับข้อความพิกัดและหมายเหตุที่เกี่ยวข้อง"
+      },
+      {
+        "label": "B",
+        "text": "ใบเสร็จขายปลีก"
+      },
+      {
+        "label": "C",
+        "text": "สีบรรจุภัณฑ์"
+      },
+      {
+        "label": "D",
+        "text": "ประเทศผู้ขนส่ง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "GIR 2(b) ให้กรอบสำหรับของผสมหรือประกอบจากวัสดุหลายชนิด ต้องตรวจประเภทและลำดับถัดไป แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-014",
+    "category": "law",
+    "topic": "GIR 2(b) วัสดุผสม",
+    "question": "ของผสมไม่อาจใช้ข้อ 1 เพื่อจำแนกได้แน่ชัด ต้องทำอย่างไรต่อ",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ข้ามไปเลือกตาม GIR 3 ได้ตามเงื่อนไขที่เหมาะสม"
+      },
+      {
+        "label": "B",
+        "text": "ใช้ของแถบแรกเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ระบุไม่มีพิกัด"
+      },
+      {
+        "label": "D",
+        "text": "จำแนกตามต้นทุนโฆษณา"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "เมื่อของผสมยังไม่พบประเภทเดี่ยวต้องใช้ลำดับ GIR ถัดไปและพิจารณาเอกสารสินค้า แหล่ง WCO ตรวจหน้าในงานนี้",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-015",
+    "category": "law",
+    "topic": "GIR 3(a)",
+    "question": "สินค้าสามารถเข้าทั้งประเภทกว้างและประเภทเฉพาะพร้อมกัน หลักใดควรใช้ก่อน",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เลือกประเภทธรรมดากว้างสุด"
+      },
+      {
+        "label": "B",
+        "text": "เลือกประเภทที่มีรหัสยาวสุดเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "เลือกประเภทเฉพาะที่อธิบายรายละเอียดมากกว่า"
+      },
+      {
+        "label": "D",
+        "text": "เลือกตามราคา"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "GIR 3(a) ให้ประเภทรายละเอียดเฉพาะมีความสำคัญเหนือประเภทกว้าง แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-016",
+    "category": "law",
+    "topic": "GIR 3(a) หลักเกณฑ์เฉพาะ",
+    "question": "ข้อใดเหมาะกับกรณีประเภทรายละเอียดและประเภทธรรมดาอธิบายสินค้ารายเดียวกัน",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ใช้ประเภทรายละเอียดก่อนตาม GIR 3(a)"
+      },
+      {
+        "label": "B",
+        "text": "ใช้ประเภทธรรมดาเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ใช้พิกัดโดยผู้ขนส่ง"
+      },
+      {
+        "label": "D",
+        "text": "ไม่ต้องบันทึกเหตุผล"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หลักประเภทรายละเอียดเฉพาะต้องเทียบข้อความและหมายเหตุที่เกี่ยวข้อง แหล่ง WCO ตรวจหน้าในงานนี้",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-017",
+    "category": "law",
+    "topic": "GIR 3(b)",
+    "question": "ชุดสินค้าตาม GIR 3(b) ควรจำแนกด้วยสิ่งใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สิ่งประดิษฐ์หรือวัสดุที่กำหนดคุณสมบัติหลักของชุด"
+      },
+      {
+        "label": "B",
+        "text": "ลายเซ็นผู้ซื้อ"
+      },
+      {
+        "label": "C",
+        "text": "ขนาดกล่องเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "รหัสประเทศผู้ส่ง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "GIR 3(b) ใช้วัตถุหรือวัสดุที่ให้อรรถประโยชน์หลักเมื่อสินค้าถูกจัดเป็นชุดเพื่อวัตถุประสงค์เฉพาะ แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-018",
+    "category": "law",
+    "topic": "GIR 3(c)",
+    "question": "เมื่อนำ GIR 3(a) และ 3(b) มาใช้แล้วยังคงเลือกได้หลายประเภทเท่าเทียมควรใช้หลักใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "GIR 3(c) เลือกประเภทที่เรียงลำดับต่อไป"
+      },
+      {
+        "label": "B",
+        "text": "เลือกประเภทที่อากรสูง"
+      },
+      {
+        "label": "C",
+        "text": "ไม่ระบุพิกัด"
+      },
+      {
+        "label": "D",
+        "text": "เลือกตามวันที่ยื่น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "GIR 3(c) เป็นวิธีเลือกสุดท้ายสำหรับประเภทที่ยังเท่ากัน แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-019",
+    "category": "law",
+    "topic": "GIR 4",
+    "question": "ของไม่มีประเภทตรงและไม่เข้าเงื่อนไขกฎก่อนหน้า ให้ใช้แนวทางใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ไม่มีทางจำแนก"
+      },
+      {
+        "label": "B",
+        "text": "จำแนกตามประเภทของที่คล้ายกันมากที่สุด"
+      },
+      {
+        "label": "C",
+        "text": "จำแนกตามชื่อผู้ผลิต"
+      },
+      {
+        "label": "D",
+        "text": "เลือกประเภทผู้ขายอื่น"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "GIR 4 ใช้สำหรับกรณีที่ไม่มีประเภทโดยตรงและของคล้ายกับของที่ระบุ แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-020",
+    "category": "law",
+    "topic": "GIR 5",
+    "question": "บรรจุภัณฑ์พร้อมของในสภาพที่ใช้กับของนั้นและมีลักษณะพิเศษควรพิจารณาตามบทใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "GIR 5 สำหรับกรณีบรรจุภัณฑ์ที่มีลักษณะเฉพาะหรือออกแบบสำหรับของ"
+      },
+      {
+        "label": "B",
+        "text": "GIR 1 เสมอ"
+      },
+      {
+        "label": "C",
+        "text": "GIR 3(c) โดยไม่ดูรูปแบบ"
+      },
+      {
+        "label": "D",
+        "text": "ไม่มีข้อใด"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "GIR 5 แยกบรรจุภัณฑ์พิเศษและบรรจุภัณฑ์ขายปลีกตามเงื่อนไข ต้องตรวจข้อความประเภทย่อย แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-021",
+    "category": "law",
+    "topic": "GIR 6",
+    "question": "การลงระดับประเภทย่อยภายในตอนเดียวกันควรดำเนินอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เริ่มจากชื่อประเภทย่อยและหมายเหตุตามลำดับในตอนนั้น"
+      },
+      {
+        "label": "B",
+        "text": "เลือกเลขย่อยสุดท้ายทันที"
+      },
+      {
+        "label": "C",
+        "text": "ใช้รหัสผู้ขาย"
+      },
+      {
+        "label": "D",
+        "text": "ไม่อ้าง GIR 6"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "GIR 6 กำหนดการใช้ลำดับข้อความเฉพาะระดับย่อยภายในตอนเดียวกัน แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-022",
+    "category": "law",
+    "topic": "หมายเหตุตอน",
+    "question": "หมายเหตุตอนมีความสำคัญต่อการจำแนกอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "กำหนดขอบเขต เงื่อนไข หรือข้อยกเว้นสำหรับการใช้ประเภทในตอนนั้น"
+      },
+      {
+        "label": "B",
+        "text": "ไม่มีผลต่อพิกัด"
+      },
+      {
+        "label": "C",
+        "text": "แทน GIR 1 ได้ทั้งหมด"
+      },
+      {
+        "label": "D",
+        "text": "กำหนดอัตราภาษีเงินได้"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หมายเหตุตอนเป็นส่วนของโครงสร้างพิกัดที่ต้องอ่านร่วม GIR และข้อความประเภท รายละเอียดต้องตรวจพิกัดฉบับที่มีผลบังคับ",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-023",
+    "category": "law",
+    "topic": "หมายเหตุหมวด",
+    "question": "ข้อใดแสดงการใช้หมายเหตุหมวดอย่างถูกต้อง",
+    "choices": [
+      {
+        "label": "A",
+        "text": "อ่านร่วมข้อความหมวด ตอน ประเภทและ GIR"
+      },
+      {
+        "label": "B",
+        "text": "อ่านเฉพาะราคาสินค้า"
+      },
+      {
+        "label": "C",
+        "text": "อ่านเฉพาะชื่อภาษาอังกฤษ"
+      },
+      {
+        "label": "D",
+        "text": "อ่านเฉพาะชื่อผู้ขาย"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หมายเหตุหมวดช่วยกำหนดขอบเขตหรือยกเว้นอย่างเป็นทางการ ต้องตีความร่วมโครงสร้างพิกัดทั้งหมด แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-024",
+    "category": "law",
+    "topic": "ของวัสดุผสม",
+    "question": "เมื่อวิเคราะห์ของผสมควรเริ่มด้วยข้อมูลใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "อัตราแลกเปลี่ยน"
+      },
+      {
+        "label": "B",
+        "text": "องค์ประกอบ วัสดุหลัก คุณสมบัติ ใช้ และข้อความพิกัด"
+      },
+      {
+        "label": "C",
+        "text": "ลายมือผู้ขนส่ง"
+      },
+      {
+        "label": "D",
+        "text": "ราคาขายปลีก"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "การจำแนกของผสมต้องอิงหลักฐานทางเคมีหรือกายภาพและการใช้จริงรวมกับ GIR และหมายเหตุ แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-025",
+    "category": "law",
+    "topic": "เครื่องจักร",
+    "question": "ชิ้นส่วนเครื่องจักรควรจำแนกพิจารณาจากปัจจัยใดเป็นหลัก",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ประเภทเครื่องที่ใช้ ประเภทชิ้นส่วนเฉพาะ และฟังก์ชันทางเทคนิค"
+      },
+      {
+        "label": "B",
+        "text": "อายุของกล่องบรรจุ"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อบริษัทผู้ซื้อ"
+      },
+      {
+        "label": "D",
+        "text": "ราคาตลาดในประเทศ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ชิ้นส่วนอาจมีประเภทเฉพาะหรือประเภทตามเครื่อง ต้องตรวจเอกสารเทคนิค หมายเหตุและ GIR แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-026",
+    "category": "law",
+    "topic": "ชุดของ",
+    "question": "สินค้าขายเป็นชุดที่จัดรวมเพื่อวัตถุประสงค์เดียวควรตรวจอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "คุณสมบัติหลักของชุด การบรรจุและวัตถุประสงค์รวม"
+      },
+      {
+        "label": "B",
+        "text": "ยอดโฆษณารายปี"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อพนักงานขาย"
+      },
+      {
+        "label": "D",
+        "text": "อัตราภาษีเงินได้"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ชุดของอาจจำแนกโดยคุณสมบัติหลักตาม GIR 3(b) หากจัดร่วมเพื่อวัตถุประสงค์เฉพาะ แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-027",
+    "category": "law",
+    "topic": "เอกสารจำแนก",
+    "question": "ข้อใดเป็นหลักฐานสนับสนุนการจำแนกพิกัดที่ดีที่สุด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ชื่อผู้ขายและราคาปลีกเท่านั้น"
+      },
+      {
+        "label": "B",
+        "text": "รายละเอียดส่วนประกอบ วิธีใช้ ข้อมูลเทคนิค ภาพและเอกสารผู้ผลิต"
+      },
+      {
+        "label": "C",
+        "text": "ภาพกล่องเบลอ"
+      },
+      {
+        "label": "D",
+        "text": "ความเห็นบนสื่อเท่านั้น"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "เอกสารเทคนิคและข้อมูลผลิตภัณฑ์ช่วยพิสูจน์คุณสมบัติและวัตถุประสงค์เพื่ออ้างข้อความพิกัด รายละเอียดพิกัดต้องตรวจฉบับปัจจุบัน",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-028",
+    "category": "law",
+    "topic": "คำวินิจฉัยล่วงหน้า",
+    "question": "การอ้างคำวินิจฉัยล่วงหน้าพิกัดต้องสอดคล้องกับสาระใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ข้อมูลสินค้าตามคำขอและขอบเขตเงื่อนไขคำวินิจฉัย"
+      },
+      {
+        "label": "B",
+        "text": "สินค้าประเภทใดก็ได้"
+      },
+      {
+        "label": "C",
+        "text": "อัตราอากรทุกปี"
+      },
+      {
+        "label": "D",
+        "text": "ช่องทางขนส่ง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "คำวินิจฉัยล่วงหน้ามีผลภายใต้ข้อมูลและเงื่อนไขที่ระบุ ต้องตรวจว่าของตรงกับคำวินิจฉัย แหล่ง WCO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WCO Harmonized System overview",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-029",
+    "category": "law",
+    "topic": "มูลค่าศุลกากร",
+    "question": "วัตถุประสงค์หลักของมูลค่าศุลกากรคืออะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "กำหนดฐานกฎหมายในการคำนวณภาระศุลกากร"
+      },
+      {
+        "label": "B",
+        "text": "กำหนดราคาขายปลีก"
+      },
+      {
+        "label": "C",
+        "text": "กำหนดภาษีเงินได้บุคคล"
+      },
+      {
+        "label": "D",
+        "text": "กำหนดค่าเช่า"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "มูลค่าศุลกากรเป็นฐานสำหรับภาระอากรในกรอบกฎหมาย ต้องแยกจากราคาปลีกหรือบันทึกบัญชีทั่วไป รายละเอียดดูแหล่ง WTO ที่ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-030",
+    "category": "law",
+    "topic": "มูลค่าธุรกรรม",
+    "question": "วิธีมูลค่าราคาซื้อขายเริ่มจากข้อมูลใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ราคาธุรกรรมจริงที่ปรับตามเกณฑ์กฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "ราคาขายของร้านค้าปลีก"
+      },
+      {
+        "label": "C",
+        "text": "ต้นทุนโฆษณา"
+      },
+      {
+        "label": "D",
+        "text": "ราคาที่ผู้ขายเสนอภายหลัง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "วิธีหลักอิงธุรกรรมจริงของสินค้าและรายการปรับที่กฎหมายอนุญาต แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-031",
+    "category": "law",
+    "topic": "เงื่อนไขธุรกรรม",
+    "question": "ข้อจำกัดการขายของนำเข้าทำให้ใช้มูลค่าธุรกรรมได้อย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ไม่อิทธิพลเสมอ ต้องตรวจว่าข้อจำกัดมีผลต่อมูลค่าตามเกณฑ์หรือไม่"
+      },
+      {
+        "label": "B",
+        "text": "ใช้ราคาสูงสุดเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ใช้ราคาผู้ซื้อกำหนด"
+      },
+      {
+        "label": "D",
+        "text": "ไม่ต้องยื่นเอกสาร"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ข้อจำกัดหรือเงื่อนไขต้องวิเคราะห์ความเกี่ยวข้องกับธุรกรรมและความเป็นอิสระ แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-032",
+    "category": "law",
+    "topic": "ความสัมพันธ์ผู้ซื้อขาย",
+    "question": "เมื่อผู้ซื้อและผู้ขายมีความสัมพันธ์กัน ราคาซื้อขายจะใช้ไม่ได้เสมอหรือไม่",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ใช้ไม่ได้เสมอ"
+      },
+      {
+        "label": "B",
+        "text": "ใช้ได้เสมอโดยไม่ต้องตรวจ"
+      },
+      {
+        "label": "C",
+        "text": "ไม่เกี่ยวกับมูลค่า"
+      },
+      {
+        "label": "D",
+        "text": "ไม่ตัดทิ้งทันที ต้องตรวจว่าความสัมพันธ์กระทบต่อราคา"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "ความสัมพันธ์ต้องสอบว่ายังแสดงมูลค่าที่เป็นธรรมและไม่มีผลต่อราคา แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-033",
+    "category": "law",
+    "topic": "รายการที่ปรับเพิ่ม",
+    "question": "ข้อใดอาจเป็นรายการที่เพิ่มต่อมูลค่าหากผู้ซื้อจ่ายและเกี่ยวข้องโดยตรง",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ค่าบันเทิงผู้บริโภค"
+      },
+      {
+        "label": "B",
+        "text": "ภาษีภายในประเทศภายหลังนำเข้า"
+      },
+      {
+        "label": "C",
+        "text": "วัสดุ เครื่องมือ หรือสิทธิที่กฎหมายอนุญาตให้บวก"
+      },
+      {
+        "label": "D",
+        "text": "ค่าบริการไม่มีหลักฐาน"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "รายการปรับเพิ่มต้องพิสูจน์ว่าผู้ซื้อจ่ายและเกี่ยวข้องกับของ แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-034",
+    "category": "law",
+    "topic": "การหักรายการ",
+    "question": "เมื่อกฎอนุญาตหักรายการออกจากมูลค่า ต้องมีเงื่อนไขใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ต้องแยกได้ชัดเจน มีหลักฐานและอยู่ภายใต้เกณฑ์หัก"
+      },
+      {
+        "label": "B",
+        "text": "หักทุกค่าขนส่ง"
+      },
+      {
+        "label": "C",
+        "text": "หักทุกค่าประกัน"
+      },
+      {
+        "label": "D",
+        "text": "หักตามอำเภอใจ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การหักต้องระบุลักษณะรายการและหลักฐานที่เชื่อถือได้ แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-035",
+    "category": "law",
+    "topic": "ค่าขนส่งและประกัน",
+    "question": "ในการพิจารณารวมค่าขนส่งและประกันต้องอิงข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เงื่อนไขส่งมอบ จุดส่งมอบ และข้อกำหนด Incoterms ที่เกี่ยวข้อง"
+      },
+      {
+        "label": "B",
+        "text": "ราคาขายปลีก"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อสาขาร้านค้า"
+      },
+      {
+        "label": "D",
+        "text": "สีภาชนะ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "จุดส่งมอบและเงื่อนไขการขนส่งมีผลต่อส่วนที่รวมในมูลค่า ผู้ใช้ควรตรวจกฎหมายและ Incoterms ฉบับที่อ้าง แหล่ง ICC และ WTO ถูกตรวจหน้า 2026-12-24",
+    "sourceTitle": "ICC Incoterms rules overview",
+    "sourceUrl": "https://iccwbo.org/business-solutions/incoterms-rules/",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-036",
+    "category": "law",
+    "topic": "สกุลเงิน",
+    "question": "เมื่อต้องแปลงสกุลเงินเพื่อมูลค่าศุลกากรควรใช้สิ่งใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "อัตราแลกเปลี่ยนตามวันที่และเกณฑ์ที่กฎหมายศุลกากรกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "อัตราตามผู้ขายเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "แปลง 1 ต่อ 1"
+      },
+      {
+        "label": "D",
+        "text": "อัตรา ณ วันชำระภาษีเท่านั้น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "อัตราและวันที่อ้างอิงต้องเป็นไปตามกฎหมายศุลกากรที่มีผลบังคับ รายละเอียดประเด็นอัตราแลกเปลี่ยนอาจตรวจเพิ่มเติมจากกฎหมายปัจจุบัน",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-037",
+    "category": "law",
+    "topic": "วิธีสำรอง",
+    "question": "เมื่อไม่อาจใช้วิธีมูลค่าตามลำดับได้ วิธีสำรองต้องใช้อย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ใช้ข้อมูลเหมาะสมภายใต้ลำดับและข้อจำกัดโดยไม่อิงสมมติฐานเกินสมควร"
+      },
+      {
+        "label": "B",
+        "text": "ใช้ราคาสูงสุดเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ใช้ราคาสุ่ม"
+      },
+      {
+        "label": "D",
+        "text": "ใช้โดยไม่มีหลักฐาน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "วิธีสำรองมีเงื่อนไขและข้อจำกัดเพื่อป้องกันการกำหนดมูลค่าโดยสุ่ม แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-038",
+    "category": "law",
+    "topic": "สินค้าคล้ายกัน",
+    "question": "การเปรียบเทียบสินค้าคล้ายกันเพื่อมูลค่าต้องคำนึงถึงอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "คุณสมบัติ ระดับการค้า เวลาและสภาพการขายที่เทียบได้"
+      },
+      {
+        "label": "B",
+        "text": "สีภาชนะเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อผู้ขนส่ง"
+      },
+      {
+        "label": "D",
+        "text": "หมายเลขตู้คอนเทนเนอร์"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สินค้าคล้ายกันต้องเปรียบเทียบคุณสมบัติและเงื่อนไขในเกณฑ์ที่กฎหมายกำหนด แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-039",
+    "category": "law",
+    "topic": "วิธีหักมูลค่า",
+    "question": "วิธีหักมูลค่าจากราคาขายภายในประเทศต้องอาศัยหลักฐานใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "รายการขายในสภาพใกล้เคียงที่ปรับรายการตามกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "ราคาขายใดก็ได้"
+      },
+      {
+        "label": "C",
+        "text": "ต้นทุนโฆษณา"
+      },
+      {
+        "label": "D",
+        "text": "ภาษีภายในที่หักไม่ได้"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "วิธีหักมูลค่าต้องมีธุรกรรมขายที่เหมาะสมและมีการปรับรายการตามกฎหมาย แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-040",
+    "category": "law",
+    "topic": "royalty",
+    "question": "ค่าลิขสิทธิ์ควรบวกต่อมูลค่าต้องวิเคราะห์ประเด็นใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "การจ่ายเป็นเงื่อนไขของของหรือเกี่ยวข้องกับสินค้าและกฎหมายอนุญาต"
+      },
+      {
+        "label": "B",
+        "text": "ไม่มีผลเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "เปลี่ยนพิกัดเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "หักราคาทุกกรณี"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ค่าลิขสิทธิ์ต้องตรวจเงื่อนไขการจ่าย ความสัมพันธ์และส่วนที่เกี่ยวข้องกับสินค้า แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-041",
+    "category": "law",
+    "topic": "เอกสารมูลค่า",
+    "question": "เอกสารมูลค่าที่เชื่อถือได้ควรเชื่อมข้อมูลในชุดใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สัญญา ใบแจ้งหนี้ เงื่อนไขส่งมอบ และหลักฐานการชำระ"
+      },
+      {
+        "label": "B",
+        "text": "ภาพโฆษณาเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ข้อมูลบริษัทคู่แข่ง"
+      },
+      {
+        "label": "D",
+        "text": "ชื่อพนักงานขนส่งเท่านั้น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "เอกสารต้องสอดคล้องและพิสูจน์เงื่อนไขธุรกรรม แหล่ง WTO ตรวจหน้า 2026-12-24",
+    "sourceTitle": "WTO Customs valuation information",
+    "sourceUrl": "https://www.wto.org/english/tratop_e/cusval_e/cusval_info_e.htm",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-042",
+    "category": "law",
+    "topic": "รายการนำเข้า",
+    "question": "รายการสินค้านำเข้าต้องระบุข้อมูลใดสำหรับพิธีการที่สมบูรณ์",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ผู้เกี่ยวข้อง รายละเอียดสินค้า พิกัด มูลค่า และเอกสารประกอบ"
+      },
+      {
+        "label": "B",
+        "text": "ประวัติส่วนตัวทั้งหมด"
+      },
+      {
+        "label": "C",
+        "text": "ราคาขายปลีกภายในประเทศ"
+      },
+      {
+        "label": "D",
+        "text": "ชื่อผู้ขนส่งและไม่มีสินค้า"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "รายการต้องเชื่อมข้อมูลเพื่อให้เจ้าหน้าที่ประเมินสินค้า อากรและสิทธิได้ รายละเอียดต้องตรวจกฎหมายและระบบปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: แบบรายการและพิธีการนำเข้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-043",
+    "category": "law",
+    "topic": "บัญชีราคาสินค้า",
+    "question": "บัญชีราคาสินค้าในการนำเข้ามีหน้าที่ให้ข้อมูลสำคัญใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ผู้ส่ง ผู้รับ รายละเอียดสินค้า จำนวน พิกัด มูลค่า และเอกสารอ้างอิง"
+      },
+      {
+        "label": "B",
+        "text": "ข้อมูลลูกค้าส่วนตัว"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อโรงแรมเท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "คะแนนเครดิตบุคคล"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "บัญชีสินค้าต้องบรรยายสินค้าตามความเป็นจริงเพื่อประเมินพิกัด มูลค่าและสิทธิ รายละเอียดต้องตรวจประกาศปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: เอกสารพิธีการนำเข้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-044",
+    "category": "law",
+    "topic": "การตรวจสินค้า",
+    "question": "จุดประสงค์หลักของการตรวจสินค้าในพิธีการคืออะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ยืนยันรายการ เอกสาร พิกัด มูลค่า และสถานะของตามอำนาจที่กฎหมายกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "เปลี่ยนเจ้าของสินค้า"
+      },
+      {
+        "label": "C",
+        "text": "กำหนดราคาขายต่อผู้บริโภค"
+      },
+      {
+        "label": "D",
+        "text": "ยกเลิกสิทธิอุทธรณ์"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การตรวจสินค้าเป็นมาตรการยืนยันข้อมูลและปฏิบัติตามกฎหมาย ต้องเป็นไปตามอำนาจ วิธีการและสิทธิผู้เกี่ยวข้อง",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-045",
+    "category": "law",
+    "topic": "การปล่อยสินค้า",
+    "question": "ผลของการปล่อยของออกจากควบคุมศุลกากรคือข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สิ้นภาระพิธีการบางส่วนแต่อาจมีอำนาจตรวจภายหลังและหน้าที่เก็บหลักฐานยังคงอยู่"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกกฎหมายศุลกากร"
+      },
+      {
+        "label": "C",
+        "text": "โอนสินค้าของรัฐ"
+      },
+      {
+        "label": "D",
+        "text": "หมดสิทธิอุทธรณ์"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การปล่อยสินค้าไม่ใช่การยกเลิกหน้าที่หรืออำนาจตรวจตามกฎหมายทั้งหมด ต้องตรวจเงื่อนไขรายการแต่ละกรณี",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-046",
+    "category": "law",
+    "topic": "การประเมินอากร",
+    "question": "การประเมินอากรต้องอิงข้อมูลใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "พิกัด มูลค่า อัตราที่ใช้ สิทธิที่อ้างและอำนาจกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "ความชอบส่วนตัว"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อผู้ขายเท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "ราคาประกาศในตลาดทั่วไป"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การประเมินอากรต้องตรวจข้อมูลและจัดทำบันทึกเหตุผลตามกฎหมาย และรายละเอียดอัตราต้องตรวจฉบับที่ใช้บังคับ",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560 และพิกัดอัตราศุลกากร",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-047",
+    "category": "law",
+    "topic": "การชำระอากร",
+    "question": "หลักฐานการชำระอากรควรประกอบด้วยอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "รายการ ยอด วันที่ ช่องทางที่ทางการกำหนดและหลักฐานรับชำระ"
+      },
+      {
+        "label": "B",
+        "text": "การโอนให้เจ้าหน้าที่ส่วนตัว"
+      },
+      {
+        "label": "C",
+        "text": "อีเมลบุคคลทั่วไป"
+      },
+      {
+        "label": "D",
+        "text": "ใบเสร็จเขียนเองโดยไม่ระบุรายการ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ผู้ประกอบการควรเก็บหลักฐานและชำระผ่านระบบหรือช่องทางอย่างเป็นทางการ รายละเอียดควรตรวจประกาศปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: การชำระอากร",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-048",
+    "category": "law",
+    "topic": "หลักประกัน",
+    "question": "หลักประกันศุลกากรใช้เพื่อวัตถุประสงค์ใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ค้ำภาระหรือเงื่อนไขพิธีการที่กฎหมายกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกหน้าที่ชำระอากร"
+      },
+      {
+        "label": "C",
+        "text": "โอนสินค้าให้รัฐ"
+      },
+      {
+        "label": "D",
+        "text": "ใช้แทนเอกสารแหล่งกำเนิด"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หลักประกันอาจค้ำประกันภาระหรือเงื่อนไขพิธีการตามกรณี ไม่ยกเลิกหน้าที่ ตรวจรายละเอียดรูปแบบและเงื่อนไขปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-049",
+    "category": "law",
+    "topic": "ตรวจปลายทาง",
+    "question": "การตรวจปลายทางหลังการปล่อยมีวัตถุประสงค์ใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ทบทวนความถูกต้องของข้อมูลและเอกสารภายใต้อำนาจตามกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "เปลี่ยนอากรโดยไม่มีเหตุผล"
+      },
+      {
+        "label": "C",
+        "text": "ยกเลิกทุกคำขอ"
+      },
+      {
+        "label": "D",
+        "text": "ตรวจเฉพาะผู้ขาย"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การตรวจหลังปล่อยอาจเกิดเพื่อยืนยันรายการและความเสี่ยง ต้องมีฐานอำนาจและสิทธิตามกระบวนการปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-050",
+    "category": "law",
+    "topic": "แก้ไขรายการ",
+    "question": "เมื่อต้องแก้ไขรายการศุลกากรที่ยื่นแล้วควรปฏิบัติอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ยื่นตามช่องทาง เหตุผล และเอกสารภายในเงื่อนไขที่กฎหมายกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "แก้ไขในเอกสารภายนอกเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ลบข้อมูลโดยไม่แจ้ง"
+      },
+      {
+        "label": "D",
+        "text": "รอจนหมดระยะเวลา"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การแก้ไขต้องดำเนินตามขั้นตอนและเหตุผลที่รับรองได้ ระยะเวลาต้องตรวจกฎหมายและระบบปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: การแก้ไขรายการอิเล็กทรอนิกส์",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-051",
+    "category": "law",
+    "topic": "ระบบอิเล็กทรอนิกส์",
+    "question": "การยื่นข้อมูลศุลกากรผ่านระบบอิเล็กทรอนิกส์ต้องคำนึงถึงสิ่งใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "การยืนยันตัวตน ความถูกต้องของข้อมูล การลงนาม และหลักฐานรับส่ง"
+      },
+      {
+        "label": "B",
+        "text": "ความเร็วอินเทอร์เน็ตเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ไฟล์ Word เท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "ลายเซ็นกระดาษทุกข้อ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ระบบอิเล็กทรอนิกส์อาจกำหนดวิธีรับรองตัวตนและหลักฐานรับข้อมูล ผู้ประกอบการควรตรวจประกาศและคู่มือปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: การปฏิบัติพิธีการอิเล็กทรอนิกส์",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-052",
+    "category": "law",
+    "topic": "เอกสารควบคุม",
+    "question": "สินค้าควบคุมอาจต้องมีเอกสารควบคุมใดก่อนพิธีการ",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ใบอนุญาตหรือหนังสือรับรองจากหน่วยงานที่กฎหมายกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "ใบกำกับที่ไม่มีความเกี่ยวข้องเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ชื่อผู้ขายเท่านั้น"
+      },
+      {
+        "label": "D",
+        "text": "ประวัติผู้ขนส่ง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สินค้าควบคุมอาจต้องผ่านหน่วยงานเฉพาะ รายชื่อเอกสารและเงื่อนไขต้องตรวจประกาศรายการควบคุมปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: รายการและเอกสารควบคุมสินค้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-053",
+    "category": "law",
+    "topic": "อุทธรณ์",
+    "question": "เมื่อไม่เห็นด้วยกับคำสั่งศุลกากรควรปฏิบัติเพราะเหตุใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ศึกษาคำสั่ง พยานหลักฐาน ระยะเวลา และช่องทางอุทธรณ์ตามกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "ประท้วงสื่อโดยไม่มีเอกสาร"
+      },
+      {
+        "label": "C",
+        "text": "ส่งของออกก่อนตัดสิน"
+      },
+      {
+        "label": "D",
+        "text": "ละเลยคำสั่ง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สิทธิและระยะเวลาอุทธรณ์ต้องตรวจคำสั่งและกฎหมายปัจจุบัน ผู้ยื่นควรเก็บเอกสารเหตุผลและหลักฐาน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560 และกฎหมายวิธีพิจารณาความปกครอง",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-054",
+    "category": "law",
+    "topic": "คำสั่งมีเหตุผล",
+    "question": "คำสั่งทางปกครองที่ดีควรแสดงองค์ประกอบใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "อำนาจตามกฎหมาย ข้อเท็จจริง หลักกฎหมายและเหตุผลเชื่อมโยง"
+      },
+      {
+        "label": "B",
+        "text": "ชื่อผู้ประกอบการเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ราคาตลาดโดยไม่มีการคำนวณ"
+      },
+      {
+        "label": "D",
+        "text": "ลายมือชื่อเท่านั้น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "เหตุผลคำสั่งช่วยให้ผู้เกี่ยวข้องตรวจสอบความชอบด้วยกฎหมาย รายละเอียดตามกฎหมายปกครองต้องตรวจฉบับปัจจุบัน",
+    "sourceTitle": "หลักกฎหมายปกครองและพระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-055",
+    "category": "law",
+    "topic": "หลักสัดส่วน",
+    "question": "หลักสัดส่วนในการใช้อำนาจทางปกครองหมายความว่า",
+    "choices": [
+      {
+        "label": "A",
+        "text": "มาตรการต้องเหมาะสม จำเป็นและสมดุลกับผลที่ต้องบรรลุ"
+      },
+      {
+        "label": "B",
+        "text": "ใช้มาตรการรุนแรงที่สุดเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ผู้ประกอบการรับผิดทุกกรณี"
+      },
+      {
+        "label": "D",
+        "text": "ความเร็วสำคัญกว่ากฎหมาย"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หลักสัดส่วนเป็นหลักตรวจว่าอำนาจที่ใช้ไม่เกินสมควรและคุ้มกับประโยชน์รัฐ รายละเอียดกรณีต้องตรวจกฎหมายปัจจุบัน",
+    "sourceTitle": "หลักกฎหมายปกครอง",
+    "sourceUrl": "https://www.krisdika.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-056",
+    "category": "law",
+    "topic": "ความเสมอภาค",
+    "question": "การปฏิบัติต่อกรณีที่คล้ายกันควรเป็นอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "คงแนวปฏิบัติสม่ำเสมอและแยกความแตกต่างเฉพาะที่มีเหตุผลตามกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "เลือกปฏิบัติตามชื่อบริษัท"
+      },
+      {
+        "label": "C",
+        "text": "เปลี่ยนเงื่อนไขทุกครั้ง"
+      },
+      {
+        "label": "D",
+        "text": "ไม่บันทึกเหตุผล"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หลักความเสมอภาคสนับสนุนการใช้กฎหมายสม่ำเสมอแต่ยังคำนึงข้อเท็จจริงและมาตรฐานความเสี่ยง แหล่งอ้างอิงยังไม่ผ่านการตรวจยืนยัน",
+    "sourceTitle": "หลักกฎหมายปกครอง",
+    "sourceUrl": "https://www.krisdika.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-057",
+    "category": "law",
+    "topic": "ความเชื่อมั่นอันควร",
+    "question": "คำตอบทางการที่ชัดเจนและถูกต้องอาจก่อผลใดแก่ผู้ประกอบการ",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ก่อความเชื่อมั่นอันควรภายใต้เงื่อนไข ขอบเขตและกฎหมายที่อนุญาต"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกกฎหมายทั้งหมด"
+      },
+      {
+        "label": "C",
+        "text": "คงผลถาวรแม้กฎหมายเปลี่ยน"
+      },
+      {
+        "label": "D",
+        "text": "ยกเว้นการตรวจปกติ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การรับรองความเชื่อมั่นต้องวิเคราะห์อำนาจหน่วยงาน ความถูกต้องและขอบเขตคำตอบ รายละเอียดต้องตรวจกฎหมายปัจจุบัน",
+    "sourceTitle": "หลักกฎหมายปกครอง",
+    "sourceUrl": "https://www.krisdika.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-058",
+    "category": "law",
+    "topic": "การรับฟังผู้เกี่ยวข้อง",
+    "question": "เหตุใดกระบวนการศุลกากรบางกรณีต้องเปิดโอกาสให้ผู้เกี่ยวข้องชี้แจง",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เพื่อรับฟังข้อเท็จจริง ปกป้องสิทธิและตัดสินบนข้อมูลที่ครบถ้วน"
+      },
+      {
+        "label": "B",
+        "text": "เพื่อปิดปากผู้เกี่ยวข้อง"
+      },
+      {
+        "label": "C",
+        "text": "เพื่อยกเลิกทุกกฎ"
+      },
+      {
+        "label": "D",
+        "text": "เพื่อตัดสินโดยสุ่ม"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การรับฟังสอดคล้องกับหลักธรรมาภิบาลและสิทธิชี้แจง โดยต้องพิจารณาขั้นตอนที่กฎหมายกำหนดสำหรับกรณีนั้น",
+    "sourceTitle": "หลักกฎหมายปกครอง",
+    "sourceUrl": "https://www.krisdika.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-059",
+    "category": "law",
+    "topic": "ความลับทางการค้า",
+    "question": "ข้อมูลลับทางการค้าที่เจ้าหน้าที่ได้จากพิธีการควรจัดการอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ปกป้องตามกฎหมายและเปิดให้ตรวจสอบตามสิทธิในกรอบที่เหมาะสม"
+      },
+      {
+        "label": "B",
+        "text": "เผยแพร่สาธารณะทุกกรณี"
+      },
+      {
+        "label": "C",
+        "text": "ทิ้งโดยไม่มีเก็บรักษา"
+      },
+      {
+        "label": "D",
+        "text": "ใช้เพื่อแข่งขันคู่ค้า"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "หน่วยงานและผู้ประกอบการต้องรักษาข้อมูลลับและคุ้มครองสิทธิการเข้าถึงตามกฎหมายปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560 และกฎหมายคุ้มครองข้อมูลที่เกี่ยวข้อง",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-060",
+    "category": "law",
+    "topic": "แหล่งกำเนิดสินค้า",
+    "question": "แหล่งกำเนิดสินค้าแตกต่างจากประเทศขนส่งอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "แหล่งกำเนิดพิจารณาจากกฎการผลิตหรือการได้มาของในข้อตกลง"
+      },
+      {
+        "label": "B",
+        "text": "คือประเทศผู้ซื้อเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "คือท่าเรือผ่านเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "คือสกุลเงิน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "แหล่งกำเนิดอาจกำหนดสิทธิพิเศษและต้องวิเคราะห์กฎข้อกำหนดเฉพาะข้อตกลง หรือเอกสารรับรองที่เกี่ยวข้อง",
+    "sourceTitle": "กรมศุลกากร: หลักแหล่งกำเนิดสินค้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-061",
+    "category": "law",
+    "topic": "กฎกำเนิดภาคต้น",
+    "question": "หลักของสินค้าที่ได้มาทั้งหมดในประเทศกำหนดแนวคิดใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สินค้ารายการดังกล่าวอาจถือกำเนิดในประเทศภายใต้เงื่อนไขกฎที่เกี่ยวข้อง"
+      },
+      {
+        "label": "B",
+        "text": "ขึ้นอยู่กับชื่อแบรนด์"
+      },
+      {
+        "label": "C",
+        "text": "ขึ้นอยู่กับสัญชาติเรือ"
+      },
+      {
+        "label": "D",
+        "text": "ขึ้นอยู่กับราคาขาย"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "กฎสินค้าที่ได้มาทั้งหมดใช้ได้ในข้อตกลงกำเนิดบางประเภท ต้องตรวจเงื่อนไขและภาคผนวกฉบับที่ใช้บังคับ",
+    "sourceTitle": "กรมศุลกากร: กฎแหล่งกำเนิดสินค้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-062",
+    "category": "law",
+    "topic": "แปรสภาพเพียงพอ",
+    "question": "การเปลี่ยนแหล่งกำเนิดจากกระบวนการผลิตต้องพิสูจน์สิ่งใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "กระบวนการและเงื่อนไขการเปลี่ยนพิกัดหรือเกณฑ์แปรสภาพตามกฎกำเนิด"
+      },
+      {
+        "label": "B",
+        "text": "เปลี่ยนได้ทุกกรณี"
+      },
+      {
+        "label": "C",
+        "text": "ไม่เปลี่ยนเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "อิงชื่อผู้ขาย"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การแปรสภาพเพียงพอต้องวิเคราะห์กระบวนการ การใช้วัสดุและเกณฑ์ตามข้อตกลงที่อ้าง ต้องตรวจฉบับที่มีผลบังคับ",
+    "sourceTitle": "กรมศุลกากร: กฎแหล่งกำเนิดสินค้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-063",
+    "category": "law",
+    "topic": "หนังสือรับรองกำเนิด",
+    "question": "หนังสือรับรองแหล่งกำเนิดมีหน้าที่หลักอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ยืนยันคุณสมบัติแหล่งกำเนิดผ่านผู้มีอำนาจหรือรูปแบบที่กฎหมายกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "ยืนยันพิกัดราคาเสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ยกเลิกอากรทุกกรณี"
+      },
+      {
+        "label": "D",
+        "text": "ยืนยันเจ้าของรถขนส่ง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "เอกสารรับรองแหล่งกำเนิดเป็นหลักฐานและต้องตรวจว่าผู้ออกและรูปแบบได้รับอนุญาต รายละเอียดตรวจข้อตกลงและประกาศปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: เอกสารรับรองแหล่งกำเนิด",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-064",
+    "category": "law",
+    "topic": "การส่งตรง",
+    "question": "ข้อกำหนดการส่งตรงในสิทธิอัตราอากรพิเศษอาจหมายถึงอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ของต้องเคลื่อนย้ายตามเส้นทางหรือเงื่อนไขที่รักษาสิทธิโดยไม่เปลี่ยนแหล่งกำเนิด"
+      },
+      {
+        "label": "B",
+        "text": "ต้องส่งผ่านทุกประเทศ"
+      },
+      {
+        "label": "C",
+        "text": "ต้องส่งทางอากาศเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "เปลี่ยนแหล่งกำเนิดอัตโนมัติ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ข้อกำหนดส่งตรงหรือการผ่านประเทศอื่นแตกต่างตามข้อตกลง ต้องตรวจเงื่อนไขและหลักฐานการขนส่งฉบับที่เกี่ยวข้อง",
+    "sourceTitle": "กรมศุลกากร: สิทธิอากรพิเศษ",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-065",
+    "category": "law",
+    "topic": "ขอคืนอากร",
+    "question": "การขอคืนอากรที่ชำระไปแล้วต้องยื่นภายใต้เงื่อนไขใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เหตุขอคืน ระยะเวลา ขั้นตอน และหลักฐานตามกฎหมายที่เกี่ยวข้อง"
+      },
+      {
+        "label": "B",
+        "text": "ทางโทรศัพท์เท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "หลังขายสินค้าทุกชิ้น"
+      },
+      {
+        "label": "D",
+        "text": "เฉพาะเมื่อเจ้าหน้าที่เสนอ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "แต่ละเหตุขอคืนอากรอาจมีเงื่อนไขและระยะเวลาต่างกัน ผู้ยื่นควรตรวจกฎหมาย ประกาศและคำสั่งปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-066",
+    "category": "law",
+    "topic": "สิทธิอากรพิเศษ",
+    "question": "สิทธิลดหรือยกเว้นอากรพิเศษต้องพิสูจน์ประเด็นใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "พิกัด มูลค่า แหล่งกำเนิด สินค้าและเอกสารที่กฎหมายหรือข้อตกลงกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "ชื่อผู้ประกอบการเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ยกเลิกพิธีการทุกกรณี"
+      },
+      {
+        "label": "D",
+        "text": "ได้รับสิทธิอัตโนมัติ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สิทธิพิเศษไม่เกิดขึ้นจากคำกล่าวอ้างเพียงอย่างเดียว ต้องตรวจเงื่อนไขและเอกสารประกอบตามกฎหมายปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: สิทธิอากรและสั่งการทางศุลกากร",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-067",
+    "category": "law",
+    "topic": "อุทธรณ์พิกัด",
+    "question": "การคัดค้านคำวินิจฉัยพิกัดควรยื่นเอกสารใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ข้อมูลเทคนิค ข้อความพิกัด หมายเหตุและ GIR ที่สนับสนุนคำอธิบาย"
+      },
+      {
+        "label": "B",
+        "text": "คำขอชื่อพิกัดเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "รูปถ่ายกล่องที่ไม่มีรายละเอียด"
+      },
+      {
+        "label": "D",
+        "text": "ค่าอากรที่ต้องการ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "คำคัดค้านควรพิสูจน์คุณสมบัติและเหตุผลตีความพิกัดอย่างชัดเจน ช่องทางและระยะเวลาต้องตรวจกฎหมายปัจจุบัน",
+    "sourceTitle": "WCO Harmonized System overview และพระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.wcoomd.org/en/topics/nomenclature/overview/what-is-the-harmonized-system.aspx",
+    "sourceCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "LAW-068",
+    "category": "law",
+    "topic": "เก็บเอกสาร",
+    "question": "ผู้ประกอบการควรเก็บเอกสารศุลกากรไว้เพื่อวัตถุประสงค์ใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "พิสูจน์ความถูกต้อง ตอบข้อสังเกต และรองรับการตรวจตามระยะเวลาที่กฎหมายกำหนด"
+      },
+      {
+        "label": "B",
+        "text": "เก็บเดือนปัจจุบันเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ลบทันทีหลังปล่อย"
+      },
+      {
+        "label": "D",
+        "text": "ส่งให้ลูกค้าเก็บแทน"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ระยะเวลาเก็บเอกสารอาจต่างตามประเภทธุรกรรมและกฎหมายที่เกี่ยวข้อง ต้องตรวจฉบับที่ใช้บังคับ",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-069",
+    "category": "law",
+    "topic": "เอกสารธุรกิจ",
+    "question": "ใบกำกับสินค้าสำหรับพิธีการควรสอดคล้องกับข้อมูลใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "รายละเอียดสินค้า ราคา เงื่อนไขส่งมอบและเอกสารการค้าร่วมกัน"
+      },
+      {
+        "label": "B",
+        "text": "พิกัดโดยอัตโนมัติ"
+      },
+      {
+        "label": "C",
+        "text": "อากรที่ไม่ปรากฏ"
+      },
+      {
+        "label": "D",
+        "text": "ชื่อผู้ขนส่งเท่านั้น"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "เอกสารต้องสอดคล้องกันเพื่อพิสูจน์ของและมูลค่า เกณฑ์และรูปแบบต้องตรวจกฎหมายและประกาศปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: เอกสารประกอบพิธีการ",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-070",
+    "category": "law",
+    "topic": "การเปิดเผยเอกสาร",
+    "question": "การเปิดข้อมูลคดีให้ผู้เกี่ยวข้องต้องคำนึงถึงข้อใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "สิทธิการเข้าถึง ความลับ ข้อมูลภายนอกและข้อจำกัดตามกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "เปิดทุกเอกสารโดยไม่มีข้อจำกัด"
+      },
+      {
+        "label": "C",
+        "text": "ปิดกั้นทุกเอกสาร"
+      },
+      {
+        "label": "D",
+        "text": "ส่งเฉพาะชื่อย่อ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การเปิดเผยข้อมูลต้องสมดุลระหว่างสิทธิผู้เกี่ยวข้อง ความลับและความปลอดภัย ต้องตรวจกฎหมายปัจจุบัน",
+    "sourceTitle": "หลักกฎหมายปกครองและกฎหมายคุ้มครองข้อมูล",
+    "sourceUrl": "https://www.krisdika.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-071",
+    "category": "law",
+    "topic": "ความรับผิด",
+    "question": "การกำหนดความรับผิดด้านศุลกากรต้องอิงอะไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ข้อเท็จจริง อำนาจ หน้าที่ และกฎหมายที่มีผลกับขณะกระทำ"
+      },
+      {
+        "label": "B",
+        "text": "ชื่อผู้รับสินค้า"
+      },
+      {
+        "label": "C",
+        "text": "น้ำหนักรถขนส่ง"
+      },
+      {
+        "label": "D",
+        "text": "อัตราแลกเปลี่ยนย้อนหลัง"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ความรับผิดต้องวิเคราะห์ตามหลักกฎหมายและข้อเท็จจริง ห้ามระบุบทกำหนดโทษหรือจำนวนโดยไม่ได้ตรวจฉบับที่มีผล",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-072",
+    "category": "law",
+    "topic": "บริหารความเสี่ยง",
+    "question": "Risk Management ของกรมศุลกากรมีวัตถุประสงค์หลักอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เลือกการตรวจจากข้อมูลความเสี่ยงโดยคงหลักกฎหมายและสิทธิผู้ประกอบการ"
+      },
+      {
+        "label": "B",
+        "text": "ตรวจทุกใบเท่ากัน"
+      },
+      {
+        "label": "C",
+        "text": "ยกเว้นผู้มีรายได้สูง"
+      },
+      {
+        "label": "D",
+        "text": "ตรวจเฉพาะน้ำหนัก"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การบริหารความเสี่ยงใช้ข้อมูลเพื่อจัดลำดับการตรวจ และไม่แทนขั้นตอนพิจารณาตามกฎหมาย รายละเอียดระบบต้องตรวจประกาศปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: แนวทางบริหารความเสี่ยง",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-073",
+    "category": "law",
+    "topic": "ข้อมูลล่วงหน้า",
+    "question": "การส่งข้อมูลล่วงหน้าก่อนของมาถึงมีประโยชน์อย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ให้หน่วยงานประเมินความเสี่ยงและเตรียมพิธีการตามระบบที่กำหนด"
+      },
+      {
+        "label": "B",
+        "text": "ยกเลิกการตรวจทั้งหมด"
+      },
+      {
+        "label": "C",
+        "text": "กำหนดมูลค่าตายตัว"
+      },
+      {
+        "label": "D",
+        "text": "เปลี่ยนแหล่งกำเนิด"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "ข้อมูลล่วงหน้าเป็นองค์ประกอบสนับสนุนการบริหารความเสี่ยง ไม่เปลี่ยนหน้าที่ยื่นรายการที่ถูกต้อง รายละเอียดเงื่อนไขต้องตรวจประกาศปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: ระบบข้อมูลล่วงหน้า",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-074",
+    "category": "law",
+    "topic": "การส่งกลับหรือกำจัด",
+    "question": "เมื่อนำของที่ไม่ผ่านเงื่อนไขการนำเข้า เจ้าของควรดำเนินการอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ปฏิบัติตามคำสั่งเพื่อส่งกลับ กำจัด หรือดำเนินการตามกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "จำหน่ายในตลาดทันที"
+      },
+      {
+        "label": "C",
+        "text": "ขายให้หน่วยงานรัฐ"
+      },
+      {
+        "label": "D",
+        "text": "ซ่อนเอกสาร"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การจัดการของที่ไม่เป็นไปตามเงื่อนไขอาจมีคำสั่งหรือวิธีปฏิบัติเฉพาะ ต้องตรวจกฎหมายและคำสั่งฉบับปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-075",
+    "category": "law",
+    "topic": "สินค้าห้ามและกำกัด",
+    "question": "ของที่อยู่ในรายการห้ามหรือกำกัดต้องปฏิบัติอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ได้รับใบอนุญาต เอกสารหรืออยู่ภายใต้การห้ามตามกฎหมายและหน่วยงานควบคุม"
+      },
+      {
+        "label": "B",
+        "text": "มีอากรศูนย์เสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ไม่ต้องตรวจเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "ยกเลิกพิกัดอัตโนมัติ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สินค้าห้ามและกำกัดเป็นมาตรการควบคุมต่างหน่วยงาน รายการและเงื่อนไขอาจเปลี่ยน จึงต้องตรวจประกาศปัจจุบัน",
+    "sourceTitle": "กรมศุลกากร: รายการห้ามและกำกัด",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-076",
+    "category": "law",
+    "topic": "ทรัพย์สินทางปัญญา",
+    "question": "ของที่สงสัยละเมิดเครื่องหมายการค้าจะต้องดำเนินการอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ระงับหรือตรวจตามอำนาจเกี่ยวกับทรัพย์สินทางปัญญาและศุลกากร"
+      },
+      {
+        "label": "B",
+        "text": "นำเข้าได้เสมอ"
+      },
+      {
+        "label": "C",
+        "text": "ยกเว้นมูลค่า"
+      },
+      {
+        "label": "D",
+        "text": "เปลี่ยนแหล่งกำเนิด"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การคุ้มครองทรัพย์สินทางปัญญาอาจมีการประสานอำนาจกับพิธีการศุลกากร ต้องตรวจกฎหมายและขั้นตอนปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560 และกฎหมายทรัพย์สินทางปัญญา",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-077",
+    "category": "law",
+    "topic": "ของอันตราย",
+    "question": "ของอันตรายต้องผ่านข้อกำหนดใดนอกเหนือพิธีการทั่วไป",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ความปลอดภัย เอกสาร การบรรทุกและหน่วยงานกำกับตามกฎหมาย"
+      },
+      {
+        "label": "B",
+        "text": "บรรทุกตามปกติเท่านั้น"
+      },
+      {
+        "label": "C",
+        "text": "ไม่ต้องผ่านศุลกากร"
+      },
+      {
+        "label": "D",
+        "text": "ยกเว้นพิกัด"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สินค้าประเภทอันตรายอาจอยู่ภายใต้กฎหมายหลายฉบับ ผู้ส่งและผู้นำเข้าต้องตรวจเงื่อนไขปัจจุบัน",
+    "sourceTitle": "กรมศุลกากรและกฎหมายความปลอดภัยที่เกี่ยวข้อง",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-078",
+    "category": "law",
+    "topic": "ส่งออกชั่วคราว",
+    "question": "การส่งออกชั่วคราวเพื่อซ่อมหรือจัดแสดงควรยื่นพิธีการแบบใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "พิธีการและเอกสารที่อนุญาตการนำกลับพร้อมเงื่อนไขพิสูจน์ของเดิม"
+      },
+      {
+        "label": "B",
+        "text": "ส่งออกและไม่ต้องกลับ"
+      },
+      {
+        "label": "C",
+        "text": "หยุดคำนวณมูลค่า"
+      },
+      {
+        "label": "D",
+        "text": "เปลี่ยนพิกัดเมื่อกลับ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "การส่งออกชั่วคราวต้องมีเงื่อนไขการนำกลับ การระบุของและระยะเวลาตามกฎหมายปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-079",
+    "category": "law",
+    "topic": "การผ่านแดน",
+    "question": "การผ่านแดนหมายถึงกระบวนการใด",
+    "choices": [
+      {
+        "label": "A",
+        "text": "เคลื่อนย้ายของผ่านราชอาณาจักรภายใต้ควบคุมไปยังจุดหมายปลายทาง"
+      },
+      {
+        "label": "B",
+        "text": "นำของไปจำหน่ายภายในประเทศ"
+      },
+      {
+        "label": "C",
+        "text": "ส่งออกสมบูรณ์"
+      },
+      {
+        "label": "D",
+        "text": "ยกเลิกพิกัด"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "สินค้าผ่านแดนอยู่ภายใต้เอกสารและการควบคุมตลอดเส้นทาง ต้องตรวจเงื่อนไขและเขตศุลกากรปัจจุบัน",
+    "sourceTitle": "พระราชบัญญัติศุลกากร พ.ศ. 2560",
+    "sourceUrl": "https://www.ocs.go.th/searchlaw/law-index/item/435",
+    "sourceCheckedAt": null
+  },
+  {
+    "id": "LAW-080",
+    "category": "law",
+    "topic": "ติดตามกฎหมาย",
+    "question": "ก่อนนำระบบหรือพิธีการที่เกี่ยวข้องมาใช้ ผู้ประกอบการควรดำเนินการอย่างไร",
+    "choices": [
+      {
+        "label": "A",
+        "text": "ติดตามประกาศทางการ ตรวจผลต่อพิกัด มูลค่า เอกสารและทบทวนระบบก่อนวันมีผล"
+      },
+      {
+        "label": "B",
+        "text": "รอจนตรวจพบปัญหา"
+      },
+      {
+        "label": "C",
+        "text": "คงข้อมูลเก่าเสมอ"
+      },
+      {
+        "label": "D",
+        "text": "อ้างกฎหมายเก่าโดยไม่ตรวจ"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "กฎหมาย พิกัด และแนวปฏิบัติอาจเปลี่ยน ผู้ประกอบการควรติดตามแหล่งทางการและตรวจสอบฉบับที่มีผลบังคับ รายละเอียดที่ยังไม่ผ่านตรวจในงานนี้ต้องยืนยันซ้ำ",
+    "sourceTitle": "กรมศุลกากรและฐานข้อมูลกฎหมายราชกิจจานุเบกษา",
+    "sourceUrl": "https://www.customs.go.th/",
+    "sourceCheckedAt": null
+  }
+]
