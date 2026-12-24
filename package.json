@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "build:customs-exam-seed": "node scripts/build-customs-exam-seed.mjs"
+    "build:customs-exam-seed": "node scripts/build-customs-exam-seed.mjs",
+    "build:customs-exam-selection-migration": "node scripts/build-customs-exam-selection-migration.mjs"
   },
   "dependencies": {
     "@supabase/ssr": "^0.12.7",

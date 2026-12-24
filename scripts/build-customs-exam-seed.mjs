@@ -1,33 +1,32 @@
-import { createHash } from "node:crypto";
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import {
+  createTopicGroupMap,
+  customsExamSetId,
+  stableUuid,
+  topicGroupKey,
+} from "./customs-exam-utils.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const examSetId = "f96c58d7-2e61-4d3e-80f3-066e9d8b2100";
-const namespace = Buffer.from("c8d3885a88b84c8da8bc62f8403a4271", "hex");
+const examSetId = customsExamSetId;
 const files = [
   "customs-officer-practice-law.json",
   "customs-officer-practice-english.json",
   "customs-officer-practice-customs-math.json",
 ];
+const topicGroups = JSON.parse(
+  readFileSync(
+    path.join(root, "src", "data", "customs-officer-topic-groups.json"),
+    "utf8"
+  )
+);
 const expectedCategoryCounts = {
   law: 80,
   english: 80,
   customs_trade: 35,
   math: 5,
 };
-
-function stableUuid(value) {
-  const hash = createHash("sha1")
-    .update(Buffer.concat([namespace, Buffer.from(value, "utf8")]))
-    .digest();
-  const bytes = Buffer.from(hash.subarray(0, 16));
-  bytes[6] = (bytes[6] & 0x0f) | 0x50;
-  bytes[8] = (bytes[8] & 0x3f) | 0x80;
-  const hex = bytes.toString("hex");
-  return `${hex.slice(0, 8)}-${hex.slice(8, 12)}-${hex.slice(12, 16)}-${hex.slice(16, 20)}-${hex.slice(20)}`;
-}
 
 function sqlLiteral(value) {
   return `'${String(value).replaceAll("'", "''")}'`;
@@ -44,6 +43,16 @@ const sourceItems = files.flatMap((file) => {
 
 if (sourceItems.length !== 200) {
   throw new Error(`Expected 200 questions; found ${sourceItems.length}`);
+}
+
+const topicGroupMap = createTopicGroupMap(topicGroups);
+const sourceTopicKeys = new Set(
+  sourceItems.map((item) => topicGroupKey(item.category, item.topic))
+);
+for (const key of topicGroupMap.keys()) {
+  if (!sourceTopicKeys.has(key)) {
+    throw new Error(`Topic group mapping does not match the question bank`);
+  }
 }
 
 const ids = new Set();
@@ -87,6 +96,8 @@ const payload = sourceItems.map((item, index) => {
   prompts.add(promptKey);
 
   if (
+    typeof item.topic !== "string" ||
+    !topicGroupMap.has(topicGroupKey(item.category, item.topic)) ||
     typeof item.sourceTitle !== "string" ||
     !item.sourceTitle.trim() ||
     typeof item.sourceUrl !== "string" ||

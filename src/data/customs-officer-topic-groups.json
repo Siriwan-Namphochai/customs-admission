@@ -1,0 +1,248 @@
+[
+  {
+    "id": "law-customs-act",
+    "category": "law",
+    "label": "พ.ร.บ. ศุลกากร พ.ศ. 2560: พิธีการศุลกากร การนำเข้า–ส่งออก การผ่านแดน อำนาจพนักงาน และบทกำหนดโทษ",
+    "topics": [
+      "กรอบกฎหมายศุลกากร",
+      "พระราชบัญญัติศุลกากร",
+      "เขตศุลกากร",
+      "การนำเข้า",
+      "การส่งออก",
+      "คลังสินค้าทัณฑ์บน",
+      "อำนาจทางปกครอง",
+      "รายการนำเข้า",
+      "บัญชีราคาสินค้า",
+      "การตรวจสินค้า",
+      "การปล่อยสินค้า",
+      "การประเมินอากร",
+      "การชำระอากร",
+      "หลักประกัน",
+      "ตรวจปลายทาง",
+      "แก้ไขรายการ",
+      "ระบบอิเล็กทรอนิกส์",
+      "เอกสารควบคุม",
+      "ขอคืนอากร",
+      "เก็บเอกสาร",
+      "ความรับผิด",
+      "การส่งกลับหรือกำจัด",
+      "ส่งออกชั่วคราว",
+      "การผ่านแดน"
+    ]
+  },
+  {
+    "id": "law-tariff",
+    "category": "law",
+    "label": "พ.ร.ก. พิกัดอัตราศุลกากร พ.ศ. 2530: หลักการจัดพิกัด อัตราอากร และการยกเว้นอากร",
+    "topics": [
+      "GIR 1",
+      "ลำดับการตีความ",
+      "GIR 2(a)",
+      "GIR 2(a) ชิ้นประกอบ",
+      "GIR 2(b)",
+      "GIR 2(b) วัสดุผสม",
+      "GIR 3(a)",
+      "GIR 3(a) หลักเกณฑ์เฉพาะ",
+      "GIR 3(b)",
+      "GIR 3(c)",
+      "GIR 4",
+      "GIR 5",
+      "GIR 6",
+      "หมายเหตุตอน",
+      "หมายเหตุหมวด",
+      "ของวัสดุผสม",
+      "เครื่องจักร",
+      "ชุดของ",
+      "เอกสารจำแนก",
+      "คำวินิจฉัยล่วงหน้า",
+      "มูลค่าศุลกากร",
+      "มูลค่าธุรกรรม",
+      "เงื่อนไขธุรกรรม",
+      "ความสัมพันธ์ผู้ซื้อขาย",
+      "รายการที่ปรับเพิ่ม",
+      "การหักรายการ",
+      "ค่าขนส่งและประกัน",
+      "สกุลเงิน",
+      "วิธีสำรอง",
+      "สินค้าคล้ายกัน",
+      "วิธีหักมูลค่า",
+      "royalty",
+      "เอกสารมูลค่า",
+      "สิทธิอากรพิเศษ",
+      "อุทธรณ์พิกัด"
+    ]
+  },
+  {
+    "id": "law-customs-regulations",
+    "category": "law",
+    "label": "กฎกระทรวงและระเบียบที่เกี่ยวข้องกับงานศุลกากร",
+    "topics": [
+      "แหล่งกำเนิดสินค้า",
+      "กฎกำเนิดภาคต้น",
+      "แปรสภาพเพียงพอ",
+      "หนังสือรับรองกำเนิด",
+      "การส่งตรง",
+      "เอกสารธุรกิจ",
+      "บริหารความเสี่ยง",
+      "ข้อมูลล่วงหน้า",
+      "สินค้าห้ามและกำกัด",
+      "ติดตามกฎหมาย"
+    ]
+  },
+  {
+    "id": "law-related",
+    "category": "law",
+    "label": "กฎหมายปกครอง กฎหมายล้มละลาย หรือกฎหมายฟื้นฟูกิจการ เมื่อกำหนดไว้ในหลักสูตรรอบนั้น",
+    "topics": [
+      "ดุลพินิจ",
+      "อุทธรณ์",
+      "คำสั่งมีเหตุผล",
+      "หลักสัดส่วน",
+      "ความเสมอภาค",
+      "ความเชื่อมั่นอันควร",
+      "การรับฟังผู้เกี่ยวข้อง",
+      "ความลับทางการค้า",
+      "การเปิดเผยเอกสาร",
+      "ทรัพย์สินทางปัญญา",
+      "ของอันตราย"
+    ]
+  },
+  {
+    "id": "customs-department",
+    "category": "customs_trade",
+    "label": "โครงสร้าง ภารกิจ วิสัยทัศน์ และนโยบายของกรมศุลกากร",
+    "topics": [
+      "บทบาทกรมศุลกากร",
+      "การสำแดงสินค้า",
+      "การตรวจปล่อยสินค้า",
+      "กรอบความปลอดภัยทางการค้า",
+      "ผู้ประกอบการระดับสูง",
+      "การควบคุมด้วยบาร์โค้ด",
+      "ความปลอดภัยสินค้า",
+      "การควบคุมสินค้า",
+      "ระบบดิจิทัล",
+      "การบังคับใช้กฎหมาย",
+      "อำนวยความสะดวกทางการค้า"
+    ]
+  },
+  {
+    "id": "international-trade",
+    "category": "customs_trade",
+    "label": "พื้นฐานการค้าระหว่างประเทศ",
+    "topics": [
+      "พิกัดอัตราศุลกากร",
+      "การจำแนกสินค้า",
+      "การประเมินราคา",
+      "แหล่งกำเนิดสินค้า",
+      "ใบรับรองถิ่นกำเนิด",
+      "ข้อตกลงการค้า",
+      "ใบแจ้งหนี้พาณิชย์",
+      "เอกสารการขนส่ง",
+      "เอกสารการขนส่งทางอากาศ",
+      "ใบรายการบรรจุ",
+      "Incoterms",
+      "Incoterms FOB",
+      "Incoterms CIF",
+      "Incoterms DAP"
+    ]
+  },
+  {
+    "id": "logistics",
+    "category": "customs_trade",
+    "label": "โลจิสติกส์และกระบวนการเคลื่อนย้ายสินค้า",
+    "topics": [
+      "Logistics",
+      "Supply Chain",
+      "รูปแบบการขนส่ง",
+      "Intermodal",
+      "ตู้สินค้า",
+      "คลังสินค้า",
+      "การจัดการสินค้าคงคลัง",
+      "Container Freight Station",
+      "การประกันภัยการขนส่ง",
+      "ข้อมูลหลักก่อนส่งออก"
+    ]
+  },
+  {
+    "id": "math-ratio",
+    "category": "math",
+    "label": "ร้อยละและการเปรียบเทียบสัดส่วน",
+    "topics": [
+      "อัตราส่วน",
+      "เศษส่วนและปริมาณคงเหลือ",
+      "เปอร์เซ็นต์คงเหลือ"
+    ]
+  },
+  {
+    "id": "math-calculation",
+    "category": "math",
+    "label": "การคำนวณปริมาณ น้ำหนัก และค่าเฉลี่ย",
+    "topics": [
+      "อัตราและเวลา",
+      "ค่าเฉลี่ย"
+    ]
+  },
+  {
+    "id": "english-structure",
+    "category": "english",
+    "label": "ไวยากรณ์และโครงสร้างประโยค (Structure)",
+    "topics": [
+      "Subject-verb agreement",
+      "Present perfect",
+      "Passive voice",
+      "Third conditional",
+      "Relative clauses",
+      "Gerunds and infinitives",
+      "Modal verbs",
+      "Reported speech",
+      "Articles",
+      "Prepositions",
+      "Concessive clauses",
+      "Comparatives",
+      "Conditionals",
+      "Adverbs",
+      "Question tags",
+      "Past perfect",
+      "Infinitives",
+      "Countable nouns",
+      "Inversion",
+      "Result clauses",
+      "Indirect questions",
+      "Parallel structure",
+      "Phrasal verbs",
+      "Verb patterns",
+      "Present continuous",
+      "Defining relative clauses",
+      "Verb collocations",
+      "Quantifiers",
+      "Adjective collocations",
+      "Cleft sentences"
+    ]
+  },
+  {
+    "id": "english-vocabulary",
+    "category": "english",
+    "label": "คำศัพท์ (Vocabulary)",
+    "topics": [
+      "Administrative vocabulary",
+      "Trade vocabulary",
+      "Workplace vocabulary",
+      "Time expressions",
+      "Places and directions",
+      "Eligibility vocabulary"
+    ]
+  },
+  {
+    "id": "english-reading",
+    "category": "english",
+    "label": "การอ่านจับใจความ (Reading Comprehension)",
+    "topics": [
+      "Reading comprehension - main idea",
+      "Reading comprehension - detail",
+      "Reading comprehension - inference",
+      "Reading comprehension - purpose",
+      "Reading comprehension - vocabulary in context",
+      "Reading comprehension - result"
+    ]
+  }
+]

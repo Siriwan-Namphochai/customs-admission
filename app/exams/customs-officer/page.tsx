@@ -1,4 +1,5 @@
 import Link from "next/link";
+import topicGroupData from "@/data/customs-officer-topic-groups.json";
 
 export const metadata = {
   title: "ข้อสอบนักวิชาการศุลกากรปฏิบัติการ | Customs Admission",
@@ -6,53 +7,46 @@ export const metadata = {
     "ภาพรวมเนื้อหาความรู้เฉพาะตำแหน่ง ภาค ข สำหรับเตรียมสอบนักวิชาการศุลกากรปฏิบัติการ",
 };
 
+type TopicGroup = {
+  id: string;
+  category: string;
+  label: string;
+  topics: string[];
+};
+
+const topicGroups: TopicGroup[] = topicGroupData;
+
 const subjects = [
   {
     number: "01",
+    category: "law",
     title: "กฎหมายศุลกากรและกฎหมายที่เกี่ยวข้อง",
     emphasis: "80 ข้อ",
     summary:
       "ทบทวนกฎหมายหลักด้านศุลกากรและกฎหมายเชื่อมโยง โดยเลือกขอบเขตตามประกาศรับสมัครรอบที่ใช้อ้างอิง",
-    topics: [
-      "พ.ร.บ. ศุลกากร พ.ศ. 2560: พิธีการศุลกากร การนำเข้า–ส่งออก การผ่านแดน อำนาจพนักงาน และบทกำหนดโทษ",
-      "พ.ร.ก. พิกัดอัตราศุลกากร พ.ศ. 2530: หลักการจัดพิกัด อัตราอากร และการยกเว้นอากร",
-      "กฎกระทรวงและระเบียบที่เกี่ยวข้องกับงานศุลกากร",
-      "กฎหมายปกครอง กฎหมายล้มละลาย หรือกฎหมายฟื้นฟูกิจการ เมื่อกำหนดไว้ในหลักสูตรรอบนั้น",
-    ],
   },
   {
     number: "02",
+    category: "customs_trade",
     title: "กรมศุลกากรและการค้าระหว่างประเทศ",
     emphasis: "35 ข้อ",
     summary:
       "ความเข้าใจภารกิจของหน่วยงานและบริบทการเคลื่อนย้ายสินค้าในระบบการค้าระหว่างประเทศ",
-    topics: [
-      "โครงสร้าง ภารกิจ วิสัยทัศน์ และนโยบายของกรมศุลกากร",
-      "พื้นฐานการค้าระหว่างประเทศ",
-      "โลจิสติกส์และกระบวนการเคลื่อนย้ายสินค้า",
-    ],
   },
   {
     number: "03",
+    category: "math",
     title: "คณิตศาสตร์ประยุกต์",
     emphasis: "5 ข้อ",
     summary: "โจทย์คำนวณพื้นฐานที่เกี่ยวข้องกับการวิเคราะห์ปริมาณและสัดส่วน",
-    topics: [
-      "ร้อยละและการเปรียบเทียบสัดส่วน",
-      "การคำนวณปริมาณ น้ำหนัก และค่าเฉลี่ย",
-    ],
   },
   {
     number: "04",
+    category: "english",
     title: "ภาษาอังกฤษ",
     emphasis: "80 ข้อ",
     summary:
       "ฝึกภาษาอังกฤษที่เกี่ยวข้องกับการอ่านและทำความเข้าใจข้อความในบริบทการทำงาน",
-    topics: [
-      "ไวยากรณ์และโครงสร้างประโยค (Structure)",
-      "คำศัพท์ (Vocabulary)",
-      "การอ่านจับใจความ (Reading Comprehension)",
-    ],
   },
 ];
 
@@ -127,12 +121,22 @@ export default function CustomsOfficerExamOverviewPage() {
                 </div>
 
                 <ul className="mt-6 grid gap-3 sm:grid-cols-2">
-                  {subject.topics.map((topic) => (
+                  {topicGroups
+                    .filter((topicGroup) => topicGroup.category === subject.category)
+                    .map((topicGroup) => (
                     <li
-                      key={topic}
-                      className="rounded-xl border border-slate-700/80 bg-slate-900/40 p-4 text-sm leading-6 text-slate-200"
+                      key={topicGroup.id}
+                      className="rounded-xl border border-slate-700/80 bg-slate-900/40 transition hover:border-amber-400/70 hover:bg-slate-900/80"
                     >
-                      {topic}
+                      <Link
+                        href={`/exams/customs-officer/practice?topicGroup=${encodeURIComponent(topicGroup.id)}`}
+                        className="block rounded-xl p-4 text-sm leading-6 text-slate-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400"
+                      >
+                        <span>{topicGroup.label}</span>
+                        <span className="mt-2 block text-xs font-semibold text-amber-300">
+                          ทำข้อสอบหัวข้อนี้ →
+                        </span>
+                      </Link>
                     </li>
                   ))}
                 </ul>

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
+import topicGroupData from "@/data/customs-officer-topic-groups.json";
 import { createClient } from "@/lib/supabase/client";
 import {
   CUSTOMS_OFFICER_EXAM_SET_ID,
@@ -10,6 +11,16 @@ import {
 } from "@/lib/exams/customs-officer";
 
 type FeedbackMode = "per_question" | "after_exam";
+
+type TopicGroup = {
+  id: string;
+  category: string;
+  label: string;
+  topics: string[];
+};
+
+const topicGroups: TopicGroup[] = topicGroupData;
+const questionCountOptions = [10, 20, 30, 40, 200];
 
 type Choice = {
   id: string;
@@ -22,6 +33,8 @@ type Question = {
   id: string;
   question_text: string;
   category: string | null;
+  topic: string | null;
+  topic_group: string | null;
   question_order: number;
   choices: Choice[];
 };
@@ -67,12 +80,27 @@ type ReviewQuestion = {
 
 type QuestionRow = Omit<Question, "choices">;
 
+type AttemptQuestionRow = {
+  question_id: string;
+  question_order: number;
+};
+
 const categoryLabels: Record<string, string> = {
   law: "กฎหมายศุลกากร",
   customs_trade: "กรมศุลกากรและการค้า",
   math: "คณิตศาสตร์",
   english: "ภาษาอังกฤษ",
 };
+
+function defaultQuestionCount(availableCount: number): number {
+  if (availableCount >= 20) {
+    return 20;
+  }
+  if (availableCount >= 10) {
+    return 10;
+  }
+  return Math.max(availableCount, 0);
+}
 
 function isRecord(value: unknown): value is Record<string, unknown> {
   return typeof value === "object" && value !== null && !Array.isArray(value);
@@ -231,7 +259,11 @@ function getErrorMessage(error: unknown, fallback: string): string {
       : fallback;
 }
 
-export default function PracticeExamRunner() {
+export default function PracticeExamRunner({
+  initialTopicGroup,
+}: {
+  initialTopicGroup: string | null;
+}) {
   const router = useRouter();
   const supabase = useMemo(() => createClient(), []);
   const [pageLoading, setPageLoading] = useState(true);
@@ -240,6 +272,14 @@ export default function PracticeExamRunner() {
   const [totalQuestions, setTotalQuestions] = useState(
     CUSTOMS_OFFICER_QUESTION_COUNT
   );
+  const [selectedTopicGroup, setSelectedTopicGroup] = useState<string | null>(
+    () =>
+      topicGroups.some((topicGroup) => topicGroup.id === initialTopicGroup)
+        ? initialTopicGroup
+        : null
+  );
+  const [questionCount, setQuestionCount] = useState(20);
+  const [topicCounts, setTopicCounts] = useState<Record<string, number>>({});
   const [feedbackMode, setFeedbackMode] = useState<FeedbackMode>("after_exam");
   const [questions, setQuestions] = useState<Question[]>([]);
   const [answers, setAnswers] = useState<Record<string, string>>({});
@@ -253,6 +293,12 @@ export default function PracticeExamRunner() {
   const [isStarting, setIsStarting] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [savingQuestionId, setSavingQuestionId] = useState<string | null>(null);
+  const selectedTopic = topicGroups.find(
+    (topicGroup) => topicGroup.id === selectedTopicGroup
+  );
+  const availableQuestionCount = selectedTopicGroup
+    ? topicCounts[selectedTopicGroup] ?? 0
+    : totalQuestions;
 
   useEffect(() => {
     let active = true;
@@ -307,7 +353,32 @@ export default function PracticeExamRunner() {
           return;
         }
 
+        const { data: topicRows, error: topicError } = await supabase
+          .from("questions")
+          .select("topic_group")
+          .eq("exam_set_id", CUSTOMS_OFFICER_EXAM_SET_ID);
+
+        if (topicError) {
+          throw topicError;
+        }
+
+        const counts: Record<string, number> = {};
+        for (const row of topicRows ?? []) {
+          if (typeof row.topic_group === "string") {
+            counts[row.topic_group] = (counts[row.topic_group] ?? 0) + 1;
+          }
+        }
+
         if (active) {
+          setTopicCounts(counts);
+          if (
+            initialTopicGroup &&
+            topicGroups.some((topicGroup) => topicGroup.id === initialTopicGroup)
+          ) {
+            setQuestionCount(
+              defaultQuestionCount(counts[initialTopicGroup] ?? 0)
+            );
+          }
           setExamTitle(examSet.title);
           setTotalQuestions(examSet.total_questions);
           setExamReady(true);
@@ -332,7 +403,7 @@ export default function PracticeExamRunner() {
     return () => {
       active = false;
     };
-  }, [router, supabase]);
+  }, [initialTopicGroup, router, supabase]);
 
   const requestFeedback = useCallback(
     async (currentAttemptId: string, questionId: string, choiceId: string) => {
@@ -369,6 +440,8 @@ export default function PracticeExamRunner() {
         {
           p_exam_set_id: CUSTOMS_OFFICER_EXAM_SET_ID,
           p_feedback_mode: feedbackMode,
+          p_question_count: questionCount,
+          p_topic_group: selectedTopicGroup,
         }
       );
 
@@ -379,23 +452,36 @@ export default function PracticeExamRunner() {
         throw new Error("เริ่มทำข้อสอบไม่สำเร็จ: ไม่ได้รับรหัสการสอบ");
       }
 
+      const { data: attemptQuestionRows, error: attemptQuestionsError } =
+        await supabase
+          .from("exam_attempt_questions")
+          .select("question_id,question_order")
+          .eq("attempt_id", rawAttemptId)
+          .order("question_order", { ascending: true });
+
+      if (attemptQuestionsError) {
+        throw attemptQuestionsError;
+      }
+
+      const assignedQuestions: AttemptQuestionRow[] = attemptQuestionRows ?? [];
+      if (assignedQuestions.length !== questionCount) {
+        throw new Error(
+          `ระบบจัดข้อสอบได้ ${assignedQuestions.length} ข้อ จากที่เลือก ${questionCount} ข้อ`
+        );
+      }
+
+      const questionIds = assignedQuestions.map(
+        (question) => question.question_id
+      );
       const { data: questionRows, error: questionError } = await supabase
         .from("questions")
-        .select("id,question_text,category,question_order")
-        .eq("exam_set_id", CUSTOMS_OFFICER_EXAM_SET_ID)
-        .order("question_order", { ascending: true });
+        .select("id,question_text,category,question_order,topic,topic_group")
+        .in("id", questionIds);
 
       if (questionError) {
         throw questionError;
       }
       const rows: QuestionRow[] = questionRows ?? [];
-      if (rows.length !== totalQuestions) {
-        throw new Error(
-          `คลังข้อสอบมี ${rows.length} ข้อ แต่กำหนดไว้ ${totalQuestions} ข้อ`
-        );
-      }
-
-      const questionIds = rows.map((question) => question.id);
       const { data: choiceRows, error: choiceError } = await supabase
         .from("choices")
         .select("id,question_id,choice_label,choice_text")
@@ -413,10 +499,19 @@ export default function PracticeExamRunner() {
         choicesByQuestion.set(choice.question_id, group);
       }
 
-      const loadedQuestions = rows.map((question) => ({
-        ...question,
-        choices: choicesByQuestion.get(question.id) ?? [],
-      }));
+      const rowsById = new Map(rows.map((question) => [question.id, question]));
+      const loadedQuestions = assignedQuestions.map((assignment) => {
+        const question = rowsById.get(assignment.question_id);
+        if (!question) {
+          throw new Error("ไม่พบข้อสอบที่กำหนดไว้ในความพยายามนี้");
+        }
+
+        return {
+          ...question,
+          question_order: assignment.question_order,
+          choices: choicesByQuestion.get(question.id) ?? [],
+        };
+      });
 
       if (loadedQuestions.some((question) => question.choices.length !== 4)) {
         throw new Error("มีข้อสอบที่ตัวเลือกไม่ครบ 4 ข้อ กรุณาติดต่อผู้ดูแลระบบ");
@@ -626,6 +721,16 @@ export default function PracticeExamRunner() {
     }
   }
 
+  function changeTopicGroup(topicGroupId: string) {
+    const nextTopicGroup = topicGroupId || null;
+    const availableCount = nextTopicGroup
+      ? topicCounts[nextTopicGroup] ?? 0
+      : totalQuestions;
+
+    setSelectedTopicGroup(nextTopicGroup);
+    setQuestionCount(defaultQuestionCount(availableCount));
+  }
+
   const currentQuestion = questions[currentIndex];
   const answeredCount = Object.keys(answers).length;
 
@@ -650,7 +755,7 @@ export default function PracticeExamRunner() {
           </p>
           <h1 className="mt-3 text-2xl font-bold sm:text-3xl">{examTitle}</h1>
           <p className="mt-3 text-sm leading-6 text-slate-300">
-            {totalQuestions} ข้อ · ทำซ้ำได้ไม่จำกัด · เปิดสำหรับสมาชิกที่ได้รับอนุมัติแล้ว
+            คลังข้อสอบ {totalQuestions} ข้อ · ทำซ้ำได้ไม่จำกัด · เปิดสำหรับสมาชิกที่ได้รับอนุมัติแล้ว
           </p>
           <p className="mt-4 rounded-xl border border-amber-700/50 bg-amber-950/30 p-4 text-sm leading-6 text-amber-100">
             ชุดนี้เป็นข้อสอบฝึกหัดที่แต่งขึ้นใหม่ ไม่ใช่ข้อสอบจริงหรือสัดส่วนทางการ
@@ -666,6 +771,88 @@ export default function PracticeExamRunner() {
           </div>
         ) : phase === "setup" ? (
           <section className="mt-8 rounded-2xl border border-slate-800 bg-[#111D32] p-6 sm:p-8">
+            <h2 className="text-xl font-bold">เลือกจำนวนข้อและหัวข้อ</h2>
+            <label
+              htmlFor="topic-group"
+              className="mt-5 block text-sm font-medium text-slate-200"
+            >
+              หัวข้อที่ต้องการฝึก
+            </label>
+            <select
+              id="topic-group"
+              value={selectedTopicGroup ?? ""}
+              onChange={(event) => changeTopicGroup(event.target.value)}
+              className="mt-2 w-full rounded-xl border border-slate-700 bg-slate-900 px-4 py-3 text-sm text-white focus:border-amber-400 focus:outline-none"
+            >
+              <option value="">ทุกหัวข้อ ({totalQuestions} ข้อ)</option>
+              {Object.entries(categoryLabels).map(([category, label]) => {
+                const groups = topicGroups.filter(
+                  (topicGroup) => topicGroup.category === category
+                );
+                if (groups.length === 0) {
+                  return null;
+                }
+
+                return (
+                  <optgroup key={category} label={label}>
+                    {groups.map((topicGroup) => (
+                      <option key={topicGroup.id} value={topicGroup.id}>
+                        {topicGroup.label} ({topicCounts[topicGroup.id] ?? 0} ข้อ)
+                      </option>
+                    ))}
+                  </optgroup>
+                );
+              })}
+            </select>
+            <p className="mt-2 text-sm text-slate-400">
+              {selectedTopic
+                ? `หัวข้อนี้มี ${availableQuestionCount} ข้อให้สุ่มทำ`
+                : `คลังข้อสอบมี ${availableQuestionCount} ข้อ`}
+            </p>
+
+            <h3 className="mt-6 font-semibold">จำนวนข้อที่ต้องการทำ</h3>
+            <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-5">
+              {questionCountOptions.map((count) => {
+                if (count === 200 && selectedTopicGroup) {
+                  return null;
+                }
+
+                const disabled = count > availableQuestionCount;
+                return (
+                  <button
+                    key={count}
+                    type="button"
+                    aria-pressed={questionCount === count}
+                    disabled={disabled}
+                    onClick={() => setQuestionCount(count)}
+                    className={`rounded-xl border px-4 py-3 text-sm font-semibold transition ${
+                      questionCount === count
+                        ? "border-amber-400 bg-amber-400 text-slate-950"
+                        : "border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400"
+                    } disabled:cursor-not-allowed disabled:opacity-40`}
+                  >
+                    {count === 200 ? "ชุดเต็ม 200 ข้อ" : `${count} ข้อ`}
+                  </button>
+                );
+              })}
+              {selectedTopicGroup &&
+                availableQuestionCount > 0 &&
+                availableQuestionCount < 10 && (
+                  <button
+                    type="button"
+                    aria-pressed={questionCount === availableQuestionCount}
+                    onClick={() => setQuestionCount(availableQuestionCount)}
+                    className={`rounded-xl border px-4 py-3 text-sm font-semibold transition ${
+                      questionCount === availableQuestionCount
+                        ? "border-amber-400 bg-amber-400 text-slate-950"
+                        : "border-slate-700 bg-slate-900 text-slate-200 hover:border-amber-400"
+                    }`}
+                  >
+                    ทั้งหมด {availableQuestionCount} ข้อ
+                  </button>
+                )}
+            </div>
+
             <h2 className="text-xl font-bold">เลือกรูปแบบเฉลย</h2>
             <div className="mt-5 grid gap-4">
               <label className="flex cursor-pointer gap-3 rounded-xl border border-slate-700 p-4 hover:border-amber-400">
@@ -711,7 +898,11 @@ export default function PracticeExamRunner() {
             <button
               type="button"
               onClick={startExam}
-              disabled={isStarting}
+              disabled={
+                isStarting ||
+                questionCount < 1 ||
+                questionCount > availableQuestionCount
+              }
               className="mt-6 rounded-xl bg-amber-400 px-6 py-3 font-semibold text-slate-950 hover:bg-amber-300 disabled:opacity-50"
             >
               {isStarting ? "กำลังเตรียมข้อสอบ..." : "เริ่มทำข้อสอบ"}
@@ -742,6 +933,11 @@ export default function PracticeExamRunner() {
               {categoryLabels[currentQuestion.category || ""] ||
                 "ความรู้ทั่วไป"}
             </p>
+            {currentQuestion.topic && (
+              <p className="mt-1 text-xs text-slate-500">
+                หัวข้อย่อย: {currentQuestion.topic}
+              </p>
+            )}
             <h2 className="mt-2 text-lg font-semibold leading-8">
               {currentQuestion.question_text}
             </h2>

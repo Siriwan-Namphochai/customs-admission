@@ -4,6 +4,12 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 The registration page creates a Supabase Auth user and stores the submitted name in user metadata. Apply [`supabase/migrations/20261223214500_create_signup_profiles.sql`](./supabase/migrations/20261223214500_create_signup_profiles.sql) in the Supabase SQL Editor to create a matching `public.profiles` row for new users and backfill existing Auth users that do not have one. New profiles start with the `user` role and `pending` status.
 
+## Customs officer practice exam
+
+The exam supports random 10-, 20-, 30-, and 40-question attempts, a full 200-question attempt, and topic-specific practice. To update an existing Supabase project that already has the practice exam seeded, apply [`supabase/migrations/20261224190000_customs_exam_selection.sql`](./supabase/migrations/20261224190000_customs_exam_selection.sql) in the SQL Editor. For a fresh project, apply migrations in filename order.
+
+The question-topic mapping is maintained in [`src/data/customs-officer-topic-groups.json`](./src/data/customs-officer-topic-groups.json). Run `npm run build:customs-exam-selection-migration` after changing that mapping to regenerate the database migration.
+
 ## Getting Started
 
 First, run the development server:
