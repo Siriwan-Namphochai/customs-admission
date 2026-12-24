@@ -336,11 +336,20 @@ export default function PracticeExamRunner({
           return;
         }
 
-        const { data: examSet, error: examError } = await supabase
-          .from("exam_sets")
-          .select("title,total_questions,is_published")
-          .eq("id", CUSTOMS_OFFICER_EXAM_SET_ID)
-          .maybeSingle();
+        const [
+          { data: examSet, error: examError },
+          { data: topicRows, error: topicError },
+        ] = await Promise.all([
+          supabase
+            .from("exam_sets")
+            .select("title,total_questions,is_published")
+            .eq("id", CUSTOMS_OFFICER_EXAM_SET_ID)
+            .maybeSingle(),
+          supabase
+            .from("questions")
+            .select("topic_group")
+            .eq("exam_set_id", CUSTOMS_OFFICER_EXAM_SET_ID),
+        ]);
 
         if (examError) {
           throw examError;
@@ -352,11 +361,6 @@ export default function PracticeExamRunner({
           }
           return;
         }
-
-        const { data: topicRows, error: topicError } = await supabase
-          .from("questions")
-          .select("topic_group")
-          .eq("exam_set_id", CUSTOMS_OFFICER_EXAM_SET_ID);
 
         if (topicError) {
           throw topicError;
